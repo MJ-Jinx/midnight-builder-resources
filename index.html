@@ -149,6 +149,9 @@ section > p, .prose { max-width: 68ch; }
 .chip.lvl-a { background: var(--lvl-a-bg); color: var(--lvl-a); }
 .chip.src-o { background: var(--official-bg); color: var(--official-fg); box-shadow: 0 0 0 1px var(--official-glow), 0 0 10px 1px var(--official-glow); }
 .chip.src-c { color: var(--muted); border: 1px dashed var(--muted); }
+/* Not on Mainnet yet: amber chip, plus a bar down the card's left edge */
+.chip.net { background: var(--warn-bg); color: var(--warn); border-color: var(--warn); }
+.chip.net-d { color: var(--warn); border-color: var(--warn); border-style: dashed; text-transform: none; letter-spacing: 0; }
 .notice { border: 1px solid var(--warn); background: var(--warn-bg); border-radius: 8px; padding: 12px 14px; font-size: 0.93rem; line-height: 1.55; max-width: 78ch; }
 .notice strong { color: var(--warn); }
 
@@ -188,11 +191,12 @@ ul.watch li strong { display: block; }
 .cat-head { display: grid; gap: 8px; }
 .cat-head p { color: var(--muted); max-width: 70ch; }
 /* Label key: Level | Source, chips in an aligned column */
-.legend { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); border: 1px solid var(--line); border-radius: 10px; }
+.legend { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 10px; }
 .legend-col { padding: 14px 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
 .legend-col + .legend-col { border-left: 1px solid var(--line); }
 .legend dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 12px; align-items: baseline; }
 .legend dt, .legend dd { margin: 0; }
+.legend dl.stack { grid-template-columns: minmax(0, 1fr); gap: 6px; }
 .legend dd { font-size: 0.88rem; line-height: 1.45; color: var(--muted); }
 /* Filter panel: a two-column grid (labels | buttons) so every button group starts at the same x */
 .filters { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 16px; align-items: start; border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 14px 16px; }
@@ -232,6 +236,8 @@ ul.watch li strong { display: block; }
 .stats { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); }
 .xlinks { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; font-size: 0.85rem; }
 .item-note { font-size: 0.88rem; border-left: 3px solid var(--warn); padding-left: 10px; color: var(--fg); }
+.item.testnet { box-shadow: inset 3px 0 0 var(--warn); padding-left: 12px; }
+.start.testnet { box-shadow: inset 3px 0 0 var(--warn); }
 .empty { padding: 28px 0; color: var(--muted); }
 .disclaimer { font-size: 0.88rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 12px; }
 
@@ -271,7 +277,7 @@ footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line);
   <div class="for">For <span class="pill pill-b"><span aria-hidden="true">&lt;&gt;</span>Builders</span> &amp; <span class="pill pill-ai"><span aria-hidden="true">&#10022;</span>AI users</span></div>
   <div class="hero-main">
     <h1>Midnight <span class="amp">Builder</span><br>Resources</h1>
-    <p class="hero-sub">Setup guide for Claude Code<br class="d"> in VS Code, plus <strong>370+ repos,<br class="d"> tools &amp; MIPs</strong>.</p>
+    <p class="hero-sub">Setup guide for Claude Code<br class="d"> in VS Code, plus <strong>390+ repos,<br class="d"> tools &amp; MIPs</strong>.</p>
   </div>
   <p class="notice" role="note"><strong>Disclaimer.</strong> This is a resource list for learning, not an endorsement or an audit. Check every repo, tool and command yourself before you use it. This space changes fast: projects get updated, abandoned or compromised without notice, and entries here can go out of date. You use anything listed here at your own risk, and the author accepts no responsibility for any loss, damage or other outcome. Nothing here is financial, legal or security advice.</p>
 </header>
@@ -281,6 +287,7 @@ footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line);
     <a href="#setup" data-view="setup">Setup guide</a>
     <a href="#all" data-view="all">All tools<span class="n" data-count="all"></span></a>
     <a href="#midnight" data-view="midnight">Midnight<span class="n" data-count="midnight"></span></a>
+    <a href="#city" data-view="city">Midnight City<span class="n" data-count="city"></span></a>
     <a href="#cardano" data-view="cardano">Cardano<span class="n" data-count="cardano"></span></a>
     <a href="#ai" data-view="ai">AI tools<span class="n" data-count="ai"></span></a>
   </div>
@@ -494,6 +501,12 @@ npm install @meshsdk/core</pre></div>
           <dt><span class="chip src-c">Community</span></dt><dd>Everyone else. Listed, not audited, so check before you use it</dd>
         </dl>
       </div>
+      <div class="legend-col">
+        <div class="kicker">Network</div>
+        <dl class="stack">
+          <dt><span class="chip net">Not on Mainnet yet</span></dt><dd>Runs only on a test network (Preview, Preprod, Stagenet) or a local devnet, or is still in development, going by its own README or site. Checked 7 Dec 2026</dd>
+        </dl>
+      </div>
     </div>
     <div id="starts-wrap" hidden>
       <div class="kicker">Start here</div>
@@ -502,6 +515,7 @@ npm install @meshsdk/core</pre></div>
     <div class="filters">
       <div class="frow" id="f-src"><span class="lbl">Source</span><div class="opts"></div></div>
       <div class="frow" id="f-level"><span class="lbl">Level</span><div class="opts"></div></div>
+      <div class="frow" id="f-net"><span class="lbl">Network</span><div class="opts"></div></div>
       <div class="frow" id="f-cat"><span class="lbl">Category</span><div class="opts"></div></div>
       <div class="frow" id="f-sort"><span class="lbl">Sort</span><div class="opts"></div></div>
     </div>
@@ -544,18 +558,19 @@ npm install @meshsdk/core</pre></div>
     box.appendChild(btn);
   });
 
-  var VIEWS = ['setup', 'all', 'midnight', 'cardano', 'ai'];
-  var SECTIONS = ['midnight', 'cardano', 'ai'];
+  var VIEWS = ['setup', 'all', 'midnight', 'city', 'cardano', 'ai'];
+  var SECTIONS = ['midnight', 'city', 'cardano', 'ai'];
   var INTRO = {
-    all: 'Every entry from the Midnight, Cardano and AI tools tabs in one list.',
+    all: 'Every entry from the Midnight, Midnight City, Cardano and AI tools tabs in one list.',
     midnight: 'Official repos, community tools and DApps, plus every Midnight Improvement Proposal (MIP).',
+    city: 'Midnight City is Midnight’s simulation city run by AI agents. The official links, plus guides, agent kits, shops and stats made by City players.',
     cardano: 'Languages, SDKs, chain APIs, infrastructure, DeFi protocols, oracles and research.',
     ai: 'Claude Code plugins, agent skills and MCP servers for both chains.'
   };
   var LVL = { Beginner: 'b', Intermediate: 'i', Advanced: 'a' };
   var CHAIN = { midnight: 'Midnight', cardano: 'Cardano', both: 'Cardano + Midnight' };
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var state = { view: 'all', cat: 'all', level: 'all', src: 'all', q: '', sort: 'default' };
+  var state = { view: 'all', cat: 'all', level: 'all', src: 'all', net: 'all', q: '', sort: 'default' };
   var data = null;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -571,16 +586,22 @@ npm install @meshsdk/core</pre></div>
   function catOf(it, tab) { return it.tab === tab ? it.category : it.alsoCategory; }
   function terms() { return state.q.toLowerCase().split(/\s+/).filter(Boolean); }
   function hay(it) {
-    return (it._h = it._h || [it.name, it.owner, it.repo, it.desc, it.category, it.alsoCategory, it.level, CHAIN[it.chain], (it.tags || []).join(' '), it.official ? 'official' : 'community', it.archived ? 'archived' : ''].join(' ').toLowerCase());
+    return (it._h = it._h || [it.name, it.owner, it.repo, it.desc, it.category, it.alsoCategory, it.level, CHAIN[it.chain], (it.tags || []).join(' '), it.official ? 'official' : 'community', it.archived ? 'archived' : '', it.network ? 'not on mainnet yet testnet ' + it.network : ''].join(' ').toLowerCase());
   }
   function matchQ(it, t) { var h = hay(it); for (var i = 0; i < t.length; i++) if (h.indexOf(t[i]) < 0) return false; return true; }
   function cmp(a, b) {
-    return ((b.start ? 1 : 0) - (a.start ? 1 : 0)) || ((a.name.indexOf('MIP-') === 0) - (b.name.indexOf('MIP-') === 0)) || ((b.stars || 0) - (a.stars || 0)) || a.name.toLowerCase().localeCompare(b.name.toLowerCase());
+    return ((b.start ? 1 : 0) - (a.start ? 1 : 0)) || (a.start && b.start ? a.start - b.start : 0) || ((a.name.indexOf('MIP-') === 0) - (b.name.indexOf('MIP-') === 0)) || ((b.stars || 0) - (a.stars || 0)) || a.name.toLowerCase().localeCompare(b.name.toLowerCase());
   }
   function chip(text, cls) { return el('span', 'chip ' + cls, text); }
+  // "Not on Mainnet yet" plus where it does run (Preprod, Preview, a local devnet...)
+  function netChips(it, box) {
+    if (!it.network) return;
+    var c = chip('Not on Mainnet yet', 'net'); c.title = 'Runs on: ' + it.network; box.appendChild(c);
+    box.appendChild(chip(it.network, 'net-d'));
+  }
 
   function renderItem(it, opts) {
-    var row = el('article', 'item');
+    var row = el('article', 'item' + (it.network ? ' testnet' : ''));
     var head = el('div', 'item-head');
     var a = el('a', 'item-name', it.name); a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
     head.appendChild(a);
@@ -595,6 +616,7 @@ npm install @meshsdk/core</pre></div>
     if (!opts.showChain && it.chain === 'both') meta.appendChild(chip(CHAIN.both, 'off'));
     (it.tags || []).forEach(function (t) { if (t && t !== 'MIP') meta.appendChild(chip(t, 'off')); });
     if (it.archived) meta.appendChild(chip('Archived', 'arch'));
+    netChips(it, meta);
     var st = [];
     if (it.stars != null) st.push('★ ' + stars(it.stars));
     if (it.updated) st.push('updated ' + dateLabel(it));
@@ -638,27 +660,31 @@ npm install @meshsdk/core</pre></div>
     var pool = data.items.filter(function (it) { return live(it) && (searching || allView || inTab(it, tab)) && matchQ(it, t); });
     function srcOk(it) { return state.src === 'all' || (state.src === 'official') === !!it.official; }
     function lvlOk(it) { return state.level === 'all' || it.level === state.level; }
-    // Groups: categories on a chain tab, sections (Midnight / Cardano / AI tools) on All tools
+    function netOk(it) { return state.net === 'all' || !!it.network; }
+    // Groups: categories on a chain tab, sections (Midnight / Midnight City / Cardano / AI tools) on All tools
     function groupOf(it) { return allView ? it.tab : catOf(it, tab); }
     function groupLabel(g) { return allView ? data.tabs[g].label : g; }
-    var poolS = pool.filter(srcOk), poolL = pool.filter(lvlOk);
-    var byLevel = pool.filter(function (it) { return srcOk(it) && lvlOk(it); });
+    // Each filter row counts what the other filters leave
+    var poolS = pool.filter(function (it) { return srcOk(it) && netOk(it); });
+    var poolL = pool.filter(function (it) { return lvlOk(it) && netOk(it); });
+    var poolN = pool.filter(function (it) { return srcOk(it) && lvlOk(it); });
+    var byLevel = poolN.filter(netOk);
     var cats = searching ? null : (allView ? SECTIONS : data.tabs[tab].categories);
     var shown = byLevel.filter(function (it) { return searching || state.cat === 'all' || groupOf(it) === state.cat; });
 
     document.getElementById('cat-title').textContent = searching ? 'Search results' : (allView ? 'All tools' : data.tabs[tab].label);
-    document.getElementById('cat-intro').textContent = searching ? 'Matching “' + state.q.trim() + '” across Midnight, Cardano and AI tools.' : INTRO[tab];
+    document.getElementById('cat-intro').textContent = searching ? 'Matching “' + state.q.trim() + '” across Midnight, Midnight City, Cardano and AI tools.' : INTRO[tab];
 
     // Start-here cards
     var sw = document.getElementById('starts-wrap'), sg = document.getElementById('starts');
     sg.textContent = '';
-    var starts = (!searching && !allView && !byUpdate && state.cat === 'all' && state.level === 'all' && state.src === 'all') ? data.items.filter(function (it) { return it.start && it.tab === tab; }).sort(function (x, y) { return x.start - y.start; }) : [];
+    var starts = (!searching && !allView && !byUpdate && state.cat === 'all' && state.level === 'all' && state.src === 'all' && state.net === 'all') ? data.items.filter(function (it) { return it.start && it.tab === tab; }).sort(function (x, y) { return x.start - y.start; }) : [];
     sw.hidden = !starts.length;
     starts.forEach(function (it) {
-      var c = el('div', 'start');
+      var c = el('div', 'start' + (it.network ? ' testnet' : ''));
       var a = el('a', null, it.name); a.href = it.url; a.target = '_blank'; a.rel = 'noopener';
       c.appendChild(a); c.appendChild(el('p', null, it.desc));
-      var m = el('div', 'chips'); m.appendChild(chip(it.official ? '✓ Official' : 'Community', it.official ? 'src-o' : 'src-c')); m.appendChild(chip(it.level, 'lvl-' + LVL[it.level])); c.appendChild(m);
+      var m = el('div', 'chips'); m.appendChild(chip(it.official ? '✓ Official' : 'Community', it.official ? 'src-o' : 'src-c')); m.appendChild(chip(it.level, 'lvl-' + LVL[it.level])); netChips(it, m); c.appendChild(m);
       sg.appendChild(c);
     });
 
@@ -675,6 +701,11 @@ npm install @meshsdk/core</pre></div>
       var n = poolS.filter(function (it) { return it.level === l; }).length;
       if (n || state.level === l) lr.appendChild(fbtn(l, n, state.level === l, function () { state.level = l; render(); }));
     });
+    // Network filter: everything, or only what is not on Mainnet yet
+    var nr = resetRow('f-net');
+    nr.appendChild(fbtn('All', poolN.length, state.net === 'all', function () { state.net = 'all'; render(); }));
+    var nn = poolN.filter(function (it) { return !!it.network; }).length;
+    if (nn || state.net === 'not') nr.appendChild(fbtn('Not on Mainnet yet', nn, state.net === 'not', function () { state.net = 'not'; render(); }));
     // Category filter (Section on All tools; hidden while searching)
     var cr = resetRow('f-cat');
     document.getElementById('f-cat').hidden = searching;
@@ -694,7 +725,7 @@ npm install @meshsdk/core</pre></div>
 
     var total = data.items.filter(function (it) { return live(it) && (searching || allView || inTab(it, tab)); }).length;
     document.getElementById('count').textContent = 'Showing ' + shown.length + ' of ' + total + (byUpdate ? ' · newest GitHub activity first' : '');
-    document.getElementById('clear').hidden = !(state.cat !== 'all' || state.level !== 'all' || state.src !== 'all' || searching);
+    document.getElementById('clear').hidden = !(state.cat !== 'all' || state.level !== 'all' || state.src !== 'all' || state.net !== 'all' || searching);
 
     if (!shown.length) {
       var e = el('p', 'empty', 'Nothing matches. Try a shorter search or clear the filters.');
@@ -743,7 +774,7 @@ npm install @meshsdk/core</pre></div>
 
   var q = document.getElementById('q');
   q.addEventListener('input', function () { state.q = q.value; render(); });
-  document.getElementById('clear').addEventListener('click', function () { state.cat = 'all'; state.level = 'all'; state.src = 'all'; state.q = ''; q.value = ''; render(); });
+  document.getElementById('clear').addEventListener('click', function () { state.cat = 'all'; state.level = 'all'; state.src = 'all'; state.net = 'all'; state.q = ''; q.value = ''; render(); });
   document.querySelectorAll('.tabs a').forEach(function (a) {
     a.addEventListener('click', function () { if (state.q) { state.q = ''; q.value = ''; if (location.hash === '#' + a.dataset.view) render(); } });
   });
@@ -757,6 +788,7 @@ npm install @meshsdk/core</pre></div>
     var sp = new URLSearchParams(location.search), sq = sp.get('q');
     if (sq) { state.q = sq; q.value = sq; }
     if (sp.get('sort') === 'updated') state.sort = 'updated';
+    if (sp.get('net') === 'not') state.net = 'not';
   } catch (e) {}
   route();
   fetch('data/catalog.json', { cache: 'no-cache' })

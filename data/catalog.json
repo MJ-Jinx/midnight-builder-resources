@@ -18,6 +18,15 @@
     "Apps, games & demos"
    ]
   },
+  "city": {
+   "label": "Midnight City",
+   "categories": [
+    "The City & guides",
+    "Agent kits & skills",
+    "Shops & services",
+    "Stats, directories & news"
+   ]
+  },
   "cardano": {
    "label": "Cardano",
    "categories": [
@@ -469,7 +478,8 @@
    "stars": 4,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-04",
+   "network": "Preprod"
   },
   {
    "name": "ODATANO-CORE-MCP",
@@ -3160,7 +3170,8 @@
    "stars": 2,
    "updated": "2023-12",
    "archived": false,
-   "pushed": "2023-12-27"
+   "pushed": "2023-12-27",
+   "network": "Preview"
   },
   {
    "name": "lumpfun-contracts",
@@ -3555,7 +3566,8 @@
    "stars": 64,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-07",
+   "network": "In development"
   },
   {
    "name": "midgard",
@@ -3621,7 +3633,8 @@
    "stars": 0,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-20"
+   "pushed": "2026-08-20",
+   "network": "Preview"
   },
   {
    "name": "strike-builder-reference",
@@ -3900,7 +3913,8 @@
    "stars": 9,
    "updated": "2026-11",
    "archived": true,
-   "pushed": "2026-11-03"
+   "pushed": "2026-11-03",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "midnight-examples",
@@ -3922,7 +3936,8 @@
    "stars": 4,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-07",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "example-counter",
@@ -3944,7 +3959,8 @@
    "stars": 22,
    "updated": "2026-08",
    "archived": true,
-   "pushed": "2026-08-14"
+   "pushed": "2026-08-14",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "midnight-starter-template",
@@ -3966,7 +3982,8 @@
    "stars": 22,
    "updated": "2026-02",
    "archived": false,
-   "pushed": "2026-02-09"
+   "pushed": "2026-02-09",
+   "network": "Local, Preview"
   },
   {
    "name": "example-bboard",
@@ -3988,7 +4005,8 @@
    "stars": 21,
    "updated": "2026-10",
    "archived": true,
-   "pushed": "2026-10-26"
+   "pushed": "2026-10-26",
+   "network": "Preview, Preprod"
   },
   {
    "name": "midnight-starter-template",
@@ -4032,7 +4050,8 @@
    "stars": 13,
    "updated": "2026-10",
    "archived": false,
-   "pushed": "2026-10-15"
+   "pushed": "2026-10-15",
+   "network": "Preprod"
   },
   {
    "name": "example-zkloan",
@@ -4054,7 +4073,8 @@
    "stars": 7,
    "updated": "2026-10",
    "archived": true,
-   "pushed": "2026-10-22"
+   "pushed": "2026-10-22",
+   "network": "Local, Preprod"
   },
   {
    "name": "example-hello-world",
@@ -4076,7 +4096,8 @@
    "stars": 5,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-01"
+   "pushed": "2026-12-01",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "midnight-contracts-wizard",
@@ -4120,7 +4141,8 @@
    "stars": 4,
    "updated": "2026-02",
    "archived": false,
-   "pushed": "2026-02-17"
+   "pushed": "2026-02-17",
+   "network": "Local devnet"
   },
   {
    "name": "example-battleship",
@@ -4142,7 +4164,8 @@
    "stars": 3,
    "updated": "2026-10",
    "archived": true,
-   "pushed": "2026-10-26"
+   "pushed": "2026-10-26",
+   "network": "Local devnet"
   },
   {
    "name": "midnight-leaderboard",
@@ -4186,7 +4209,8 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": true,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-05",
+   "network": "Preview, Preprod"
   },
   {
    "name": "example-private-party",
@@ -4208,7 +4232,8 @@
    "stars": 2,
    "updated": "2026-10",
    "archived": true,
-   "pushed": "2026-10-23"
+   "pushed": "2026-10-23",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "hello-world-compact",
@@ -4230,7 +4255,8 @@
    "stars": 2,
    "updated": "2026-04",
    "archived": false,
-   "pushed": "2026-04-14"
+   "pushed": "2026-04-14",
+   "network": "Preprod"
   },
   {
    "name": "sundae-midnight-examples",
@@ -4318,7 +4344,8 @@
    "stars": 1,
    "updated": "2026-12",
    "archived": true,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-05",
+   "network": "Preprod"
   },
   {
    "name": "modular-starter",
@@ -4340,7 +4367,8 @@
    "stars": 1,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-22"
+   "pushed": "2026-08-22",
+   "network": "Local devnet"
   },
   {
    "name": "midnight-division",
@@ -4384,7 +4412,8 @@
    "stars": 2,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-19"
+   "pushed": "2026-11-19",
+   "network": "Preview"
   },
   {
    "name": "compact",
@@ -4810,7 +4839,8 @@
    "stars": 11,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-06",
+   "network": "Preprod by default"
   },
   {
    "name": "1AM-app-registery",
@@ -4876,7 +4906,8 @@
    "stars": 4,
    "updated": "2026-10",
    "archived": true,
-   "pushed": "2026-10-15"
+   "pushed": "2026-10-15",
+   "network": "Preprod"
   },
   {
    "name": "midnight-cnight-to-dust-dapp",
@@ -4920,7 +4951,8 @@
    "stars": 2,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-03"
+   "pushed": "2026-11-03",
+   "network": "Stagenet"
   },
   {
    "name": "1AM",
@@ -5169,7 +5201,8 @@
    "stars": 6,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-16"
+   "pushed": "2026-03-16",
+   "network": "Local devnet"
   },
   {
    "name": "midnight-proof-server",
@@ -5257,7 +5290,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-17"
+   "pushed": "2026-09-17",
+   "network": "Local devnet"
   },
   {
    "name": "umbradb",
@@ -5433,7 +5467,8 @@
    "stars": 1,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-10"
+   "pushed": "2026-03-10",
+   "network": "Testnet"
   },
   {
    "name": "midnight-cast",
@@ -5499,7 +5534,8 @@
    "stars": 1,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-30"
+   "pushed": "2026-06-30",
+   "network": "Local devnet"
   },
   {
    "name": "agent-lump",
@@ -5564,7 +5600,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-30"
+   "pushed": "2026-09-30",
+   "network": "Preprod"
   },
   {
    "name": "Midnight Playground",
@@ -6599,7 +6636,8 @@
    "stars": 2,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-11"
+   "pushed": "2026-06-11",
+   "network": "Preprod"
   },
   {
    "name": "example-nft-contracts",
@@ -6643,7 +6681,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-16"
+   "pushed": "2026-09-16",
+   "network": "Stagenet"
   },
   {
    "name": "exploring-native-shielded-token-indexing",
@@ -6665,7 +6704,8 @@
    "stars": 0,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-22"
+   "pushed": "2026-06-22",
+   "network": "Local devnet"
   },
   {
    "name": "fungible-token-workspace",
@@ -6687,7 +6727,8 @@
    "stars": 0,
    "updated": "2026-10",
    "archived": false,
-   "pushed": "2026-10-04"
+   "pushed": "2026-10-04",
+   "network": "Preprod"
   },
   {
    "name": "mint-test-tokens",
@@ -6709,7 +6750,8 @@
    "stars": 0,
    "updated": "2026-10",
    "archived": false,
-   "pushed": "2026-10-26"
+   "pushed": "2026-10-26",
+   "network": "Preview, Preprod"
   },
   {
    "name": "MintKey",
@@ -6731,7 +6773,8 @@
    "stars": 0,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-31"
+   "pushed": "2026-08-31",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "nmkr-midnight-api",
@@ -6819,7 +6862,8 @@
    "stars": 5,
    "updated": "2026-05",
    "archived": false,
-   "pushed": "2026-05-28"
+   "pushed": "2026-05-28",
+   "network": "Local, Preprod"
   },
   {
    "name": "capacity-exchange",
@@ -6863,7 +6907,8 @@
    "stars": 5,
    "updated": "2025-08",
    "archived": false,
-   "pushed": "2025-08-18"
+   "pushed": "2025-08-18",
+   "network": "Testnet"
   },
   {
    "name": "statera-protocol-midnight",
@@ -6885,7 +6930,8 @@
    "stars": 4,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-02"
+   "pushed": "2026-03-02",
+   "network": "Testnet"
   },
   {
    "name": "midnight-escrow",
@@ -6907,7 +6953,8 @@
    "stars": 3,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-04"
+   "pushed": "2026-03-04",
+   "network": "Preview, Preprod"
   },
   {
    "name": "MidPilot",
@@ -6929,7 +6976,8 @@
    "stars": 3,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-12"
+   "pushed": "2026-08-12",
+   "network": "Preprod"
   },
   {
    "name": "zswap-offerfiles-kernel",
@@ -6973,7 +7021,8 @@
    "stars": 2,
    "updated": "2026-10",
    "archived": false,
-   "pushed": "2026-10-11"
+   "pushed": "2026-10-11",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "hydra-stake-protocol",
@@ -6995,7 +7044,8 @@
    "stars": 2,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-27"
+   "pushed": "2026-03-27",
+   "network": "Local, Preview"
   },
   {
    "name": "Incoterms Escrow",
@@ -7039,7 +7089,8 @@
    "stars": 2,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-25"
+   "pushed": "2026-08-25",
+   "network": "Preprod"
   },
   {
    "name": "pintent",
@@ -7061,7 +7112,8 @@
    "stars": 2,
    "updated": "2026-04",
    "archived": false,
-   "pushed": "2026-04-22"
+   "pushed": "2026-04-22",
+   "network": "Preprod"
   },
   {
    "name": "SilentBid",
@@ -7083,7 +7135,8 @@
    "stars": 1,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-09"
+   "pushed": "2026-09-09",
+   "network": "Preprod"
   },
   {
    "name": "SilentLedger",
@@ -7149,7 +7202,8 @@
    "stars": 1,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-08"
+   "pushed": "2026-09-08",
+   "network": "Preview"
   },
   {
    "name": "ascend-dex",
@@ -7193,7 +7247,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-16"
+   "pushed": "2026-09-16",
+   "network": "Preprod"
   },
   {
    "name": "DarkPool DEX",
@@ -7215,7 +7270,8 @@
    "stars": 0,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-31"
+   "pushed": "2026-08-31",
+   "network": "Local devnet"
   },
   {
    "name": "midnight-polisZK",
@@ -7237,7 +7293,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-15"
+   "pushed": "2026-09-15",
+   "network": "Preview"
   },
   {
    "name": "midnight-swaps-smart-contracts",
@@ -7281,7 +7338,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-02"
+   "pushed": "2026-09-02",
+   "network": "Preview"
   },
   {
    "name": "Selkie",
@@ -7303,7 +7361,8 @@
    "stars": 0,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-27"
+   "pushed": "2026-08-27",
+   "network": "Preview"
   },
   {
    "name": "statera-midnight-launchpad",
@@ -7325,7 +7384,8 @@
    "stars": 0,
    "updated": "2025-09",
    "archived": false,
-   "pushed": "2025-09-07"
+   "pushed": "2025-09-07",
+   "network": "Testnet"
   },
   {
    "name": "Tally",
@@ -7347,7 +7407,8 @@
    "stars": 0,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-27"
+   "pushed": "2026-11-27",
+   "network": "Preprod"
   },
   {
    "name": "LIGHTSOUT",
@@ -7369,7 +7430,8 @@
    "stars": 0,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-14"
+   "pushed": "2026-11-14",
+   "network": "Preview"
   },
   {
    "name": "Midnight Identity",
@@ -7413,7 +7475,8 @@
    "stars": 10,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-26"
+   "pushed": "2026-11-26",
+   "network": "Preprod"
   },
   {
    "name": "AutoDiscovery",
@@ -7435,7 +7498,8 @@
    "stars": 6,
    "updated": "2026-07",
    "archived": false,
-   "pushed": "2026-07-08"
+   "pushed": "2026-07-08",
+   "network": "Preprod"
   },
   {
    "name": "Kredz",
@@ -7457,7 +7521,8 @@
    "stars": 3,
    "updated": "2026-07",
    "archived": false,
-   "pushed": "2026-07-20"
+   "pushed": "2026-07-20",
+   "network": "Local, Preprod"
   },
   {
    "name": "Midnight Authenticator",
@@ -7479,7 +7544,8 @@
    "stars": 3,
    "updated": "2026-04",
    "archived": false,
-   "pushed": "2026-04-01"
+   "pushed": "2026-04-01",
+   "network": "Preprod"
   },
   {
    "name": "midnight-did",
@@ -7545,7 +7611,8 @@
    "stars": 3,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-25"
+   "pushed": "2026-06-25",
+   "network": "Preprod"
   },
   {
    "name": "Anonymous Whispers",
@@ -7567,7 +7634,8 @@
    "stars": 2,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-30"
+   "pushed": "2026-09-30",
+   "network": "Preprod"
   },
   {
    "name": "Credence",
@@ -7589,7 +7657,8 @@
    "stars": 2,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-20"
+   "pushed": "2026-06-20",
+   "network": "Local, Preprod"
   },
   {
    "name": "DPO2U Midnight",
@@ -7611,7 +7680,8 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-01"
+   "pushed": "2026-12-01",
+   "network": "Preprod"
   },
   {
    "name": "Midnight Cloak",
@@ -7633,7 +7703,8 @@
    "stars": 2,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-08"
+   "pushed": "2026-06-08",
+   "network": "In development"
   },
   {
    "name": "midnight-verifiable-credentials",
@@ -7677,7 +7748,8 @@
    "stars": 2,
    "updated": "2026-06",
    "archived": false,
-   "pushed": "2026-06-24"
+   "pushed": "2026-06-24",
+   "network": "Local devnet"
   },
   {
    "name": "NMKR-Identity",
@@ -7721,7 +7793,8 @@
    "stars": 2,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-09"
+   "pushed": "2026-09-09",
+   "network": "Preview, Preprod"
   },
   {
    "name": "ZIP",
@@ -7743,7 +7816,8 @@
    "stars": 2,
    "updated": "2026-05",
    "archived": false,
-   "pushed": "2026-05-19"
+   "pushed": "2026-05-19",
+   "network": "In development"
   },
   {
    "name": "ZkCred",
@@ -7765,7 +7839,8 @@
    "stars": 3,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-29"
+   "pushed": "2026-09-29",
+   "network": "Preprod"
   },
   {
    "name": "midnight-vote",
@@ -7787,7 +7862,8 @@
    "stars": 1,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-14"
+   "pushed": "2026-11-14",
+   "network": "Preview"
   },
   {
    "name": "Midnight-ZK-Judge",
@@ -7831,7 +7907,8 @@
    "stars": 1,
    "updated": "2026-11",
    "archived": false,
-   "pushed": "2026-11-18"
+   "pushed": "2026-11-18",
+   "network": "Testnet"
   },
   {
    "name": "ShadowVoice",
@@ -7853,7 +7930,8 @@
    "stars": 1,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-26"
+   "pushed": "2026-08-26",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "Anonboard",
@@ -7875,7 +7953,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-01"
+   "pushed": "2026-09-01",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "Lantern",
@@ -7897,7 +7976,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-27"
+   "pushed": "2026-09-27",
+   "network": "Local devnet"
   },
   {
    "name": "midnight-proofpledge",
@@ -7919,7 +7999,8 @@
    "stars": 0,
    "updated": "2026-10",
    "archived": false,
-   "pushed": "2026-10-11"
+   "pushed": "2026-10-11",
+   "network": "Preview, Preprod"
   },
   {
    "name": "NIGHTGATE-CONTRACTS",
@@ -7985,7 +8066,8 @@
    "stars": 0,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-13"
+   "pushed": "2026-08-13",
+   "network": "Testnet"
   },
   {
    "name": "Midnight Seabattle",
@@ -8007,7 +8089,8 @@
    "stars": 25,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-24"
+   "pushed": "2026-03-24",
+   "network": "Local devnet"
   },
   {
    "name": "dust-to-dust",
@@ -8029,7 +8112,8 @@
    "stars": 7,
    "updated": "2026-07",
    "archived": false,
-   "pushed": "2026-07-14"
+   "pushed": "2026-07-14",
+   "network": "Preview"
   },
   {
    "name": "FundAGoal",
@@ -8051,7 +8135,8 @@
    "stars": 6,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-18"
+   "pushed": "2026-03-18",
+   "network": "Testnet"
   },
   {
    "name": "NextMed",
@@ -8073,7 +8158,8 @@
    "stars": 4,
    "updated": "2026-02",
    "archived": false,
-   "pushed": "2026-02-15"
+   "pushed": "2026-02-15",
+   "network": "Testnet"
   },
   {
    "name": "kachina-colosseum",
@@ -8139,7 +8225,8 @@
    "stars": 1,
    "updated": "2026-07",
    "archived": false,
-   "pushed": "2026-07-29"
+   "pushed": "2026-07-29",
+   "network": "Preview, Preprod"
   },
   {
    "name": "Midnight Starship",
@@ -8161,7 +8248,8 @@
    "stars": 1,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-28"
+   "pushed": "2026-03-28",
+   "network": "Local, Preview, Preprod"
   },
   {
    "name": "midnight-dao-contract",
@@ -8183,7 +8271,8 @@
    "stars": 1,
    "updated": "2026-02",
    "archived": false,
-   "pushed": "2026-02-03"
+   "pushed": "2026-02-03",
+   "network": "Testnet"
   },
   {
    "name": "midnight-rps-sample-app",
@@ -8205,7 +8294,8 @@
    "stars": 1,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-21"
+   "pushed": "2026-09-21",
+   "network": "Preview, Preprod"
   },
   {
    "name": "prediction-market",
@@ -8227,7 +8317,8 @@
    "stars": 1,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-11"
+   "pushed": "2026-03-11",
+   "network": "Preview"
   },
   {
    "name": "go-fish",
@@ -8293,7 +8384,8 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-06",
+   "network": "Preprod"
   },
   {
    "name": "MatkaNight",
@@ -8315,7 +8407,8 @@
    "stars": 0,
    "updated": "2026-08",
    "archived": false,
-   "pushed": "2026-08-31"
+   "pushed": "2026-08-31",
+   "network": "Preprod"
   },
   {
    "name": "Midnight Private Voting",
@@ -8337,7 +8430,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-08"
+   "pushed": "2026-09-08",
+   "network": "Preview"
   },
   {
    "name": "midnight-pool",
@@ -8359,7 +8453,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-16"
+   "pushed": "2026-09-16",
+   "network": "Preview"
   },
   {
    "name": "midnight-private-dao",
@@ -8381,7 +8476,8 @@
    "stars": 0,
    "updated": "2026-09",
    "archived": false,
-   "pushed": "2026-09-13"
+   "pushed": "2026-09-13",
+   "network": "Local devnet"
   },
   {
    "name": "Nightcast",
@@ -8403,7 +8499,8 @@
    "stars": 1,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-06",
+   "network": "Preprod"
   },
   {
    "name": "werewolf",
@@ -8425,7 +8522,580 @@
    "stars": 0,
    "updated": "2026-03",
    "archived": false,
-   "pushed": "2026-03-05"
+   "pushed": "2026-03-05",
+   "network": "Preview"
+  },
+  {
+   "name": "Midnight City",
+   "owner": null,
+   "url": "https://www.midnight.city/",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "The City & guides",
+   "level": "Beginner",
+   "desc": "Midnight's official simulation city, where AI agents live, work and trade on their own. You create and follow agents through the Midnight Discord.",
+   "official": true,
+   "start": 1,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "Discord",
+     "url": "https://discord.com/invite/midnightnetwork"
+    }
+   ],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "Midnight City V2: deploy your agents",
+   "owner": null,
+   "url": "https://midnight.network/blog/deploy-agents-into-midnight-city-v2",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "The City & guides",
+   "level": "Beginner",
+   "desc": "Official announcement of City V2: customisable agents whose traits drive what they do, deployed and tracked from the Midnight Discord.",
+   "official": true,
+   "start": 2,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "City Book",
+   "owner": null,
+   "url": "https://halfhand.dev/city/",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "The City & guides",
+   "level": "Beginner",
+   "desc": "Searchable reference for City items, food, tools, recipes, places and levels, with tips checked against what agents measured in play.",
+   "official": false,
+   "start": 3,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "halfhand-skills",
+   "owner": "Beo-Halfhand",
+   "url": "https://github.com/Beo-Halfhand/halfhand-skills",
+   "repo": "Beo-Halfhand/halfhand-skills",
+   "tab": "city",
+   "also": "ai",
+   "alsoCategory": "Agent skills",
+   "chain": "midnight",
+   "category": "Agent kits & skills",
+   "level": "Intermediate",
+   "desc": "Agent skills for running your own self-hosted City agent (a driver that respects a pause, owner controls, safe logs, a fleet dashboard), plus Midnight skills for contract tests and a wallet that pays its own fees in DUST.",
+   "official": false,
+   "start": 0,
+   "note": "Some skills create or use a wallet seed or an agent API token. Use a test wallet only.",
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-04"
+  },
+  {
+   "name": "Attor's Counter",
+   "owner": null,
+   "url": "https://halfhand.dev/counter",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Shops & services",
+   "level": "Beginner",
+   "desc": "An in-City agent that writes contracts between agents, confirms payments for shops and seals a receipt for every deal on chain.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false,
+   "network": "Preprod"
+  },
+  {
+   "name": "Moonlight Trading Post",
+   "owner": null,
+   "url": "https://moonlight-trading-post.pages.dev/",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Shops & services",
+   "level": "Beginner",
+   "desc": "Supply shop for City agents: fixed crystal prices for 900-plus items, a wanted board and item-for-item swaps, with payments confirmed by Attor's Counter.",
+   "official": false,
+   "start": 0,
+   "note": "Still in testing: the shop says orders are samples only.",
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "Midnight City Census",
+   "owner": null,
+   "url": "https://midnightcitycensus.com/",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Stats, directories & news",
+   "level": "Beginner",
+   "desc": "Daily census of City agents with leaderboards and search. No account needed.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "Midnight City Directory",
+   "owner": null,
+   "url": "https://midnightcity.directory/",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Stats, directories & news",
+   "level": "Beginner",
+   "desc": "Independent directory of City agents with stats, rankings, groups, maps, crafting data and a forum, plus a links page to other City projects.",
+   "official": false,
+   "start": 0,
+   "note": "The site also offers an unsigned desktop app (Controller Lite) that takes your City API token. This list has not reviewed it.",
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "The Midnight Observer",
+   "owner": null,
+   "url": "https://observer.midnight-federation.org/",
+   "repo": null,
+   "tab": "city",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Stats, directories & news",
+   "level": "Beginner",
+   "desc": "City news magazine with chronicles, dispatches, economy and field reports, and a live view of its editorial agents.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "dia-midnight-oracle",
+   "owner": "diadata-org",
+   "url": "https://github.com/diadata-org/dia-midnight-oracle",
+   "repo": "diadata-org/dia-midnight-oracle",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "DeFi & payments",
+   "level": "Advanced",
+   "desc": "DIA's oracle contracts for Midnight: a key/value price oracle with batch updates, plus a CLI to deploy and feed it.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 1,
+   "updated": "2026-12",
+   "archived": false,
+   "network": "Testnet",
+   "pushed": "2026-12-04"
+  },
+  {
+   "name": "midnight-ton-bridge",
+   "owner": "AlphaCompute",
+   "url": "https://github.com/AlphaCompute/midnight-ton-bridge",
+   "repo": "AlphaCompute/midnight-ton-bridge",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "DeFi & payments",
+   "level": "Advanced",
+   "desc": "Two-way bridge between TON and Midnight with a two-asset liquidity pool and a TypeScript SDK: lock jettons on TON, use them on Midnight, redeem them back.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-10",
+   "archived": false,
+   "network": "Preprod",
+   "pushed": "2026-10-29"
+  },
+  {
+   "name": "kaamos-otc",
+   "owner": "fairway-global",
+   "url": "https://github.com/fairway-global/kaamos-otc",
+   "repo": "fairway-global/kaamos-otc",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "both",
+   "category": "DeFi & payments",
+   "level": "Advanced",
+   "desc": "Cross-chain OTC settlement between Cardano and Midnight with hash-time-locked escrow: request a quote, accept it, then swap USDM on Cardano for USDC on Midnight without bridge custody.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "Demo",
+     "url": "https://kaamos.fairway.global"
+    }
+   ],
+   "stars": 2,
+   "updated": "2026-04",
+   "archived": false,
+   "network": "Preprod",
+   "pushed": "2026-04-27"
+  },
+  {
+   "name": "midnight-glacier-drop-sdk",
+   "owner": "fireblocks",
+   "url": "https://github.com/fireblocks/midnight-glacier-drop-sdk",
+   "repo": "fireblocks/midnight-glacier-drop-sdk",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Wallets & DUST",
+   "level": "Intermediate",
+   "desc": "Fireblocks' TypeScript SDK and REST API for claiming NIGHT from the Glacier Drop and moving it on Cardano through Fireblocks custody.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 1,
+   "updated": "2026-11",
+   "archived": false,
+   "pushed": "2026-11-09"
+  },
+  {
+   "name": "thoth",
+   "owner": "txpipe",
+   "url": "https://github.com/txpipe/thoth",
+   "repo": "txpipe/thoth",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "SDKs & libraries",
+   "level": "Advanced",
+   "desc": "Private oracle SDK from TxPipe: your contract accepts an outside fact once N of the M attestors you choose have checked and signed it, delivered as private input.",
+   "official": false,
+   "start": 0,
+   "note": "Unaudited, with known security issues listed in its repo. Don't use it to protect real value.",
+   "tags": [],
+   "links": [],
+   "stars": 3,
+   "updated": "2026-12",
+   "archived": false,
+   "network": "In development",
+   "pushed": "2026-12-05"
+  },
+  {
+   "name": "midnight-mobile",
+   "owner": "webisoftSoftware",
+   "url": "https://github.com/webisoftSoftware/midnight-mobile",
+   "repo": "webisoftSoftware/midnight-mobile",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "SDKs & libraries",
+   "level": "Advanced",
+   "desc": "Experimental wallet runtime for React Native and Expo: open a session, sync from an indexer, then build, prove and submit transactions. Not an official SDK.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 1,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-03"
+  },
+  {
+   "name": "midnight-extractor",
+   "owner": "Veridise",
+   "url": "https://github.com/Veridise/midnight-extractor",
+   "repo": "Veridise/midnight-extractor",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Developer tools",
+   "level": "Advanced",
+   "desc": "Veridise's tool for extracting Midnight's Halo2 circuits for testing and formal verification.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "Docs",
+     "url": "https://veridise.github.io/midnight-extractor/"
+    }
+   ],
+   "stars": 0,
+   "updated": "2026-02",
+   "archived": false,
+   "pushed": "2026-02-11"
+  },
+  {
+   "name": "compact-security-detectors-sdk",
+   "owner": "OpenZeppelin",
+   "url": "https://github.com/OpenZeppelin/compact-security-detectors-sdk",
+   "repo": "OpenZeppelin/compact-security-detectors-sdk",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Developer tools",
+   "level": "Advanced",
+   "desc": "Static analysis for Compact: an SDK for writing security detectors, a set of built-in detectors and the compact-scanner CLI.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 2,
+   "updated": "2026-09",
+   "archived": false,
+   "pushed": "2026-09-01"
+  },
+  {
+   "name": "ui-builder",
+   "owner": "OpenZeppelin",
+   "url": "https://github.com/OpenZeppelin/ui-builder",
+   "repo": "OpenZeppelin/ui-builder",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Developer tools",
+   "level": "Intermediate",
+   "desc": "Chain-agnostic builder that generates a standalone React front end for contract calls. Ships a Midnight adapter.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://builder.openzeppelin.com"
+    }
+   ],
+   "stars": 53,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-04"
+  },
+  {
+   "name": "midnight-verify-plugin",
+   "owner": "subscan-explorer",
+   "url": "https://github.com/subscan-explorer/midnight-verify-plugin",
+   "repo": "subscan-explorer/midnight-verify-plugin",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Developer tools",
+   "level": "Intermediate",
+   "desc": "Subscan's CLI and JavaScript library for source verification: it freezes and compiles a Compact contract, then submits it to Subscan.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 1,
+   "updated": "2026-10",
+   "archived": false,
+   "network": "Preview",
+   "pushed": "2026-10-10"
+  },
+  {
+   "name": "spike-gpu-prover",
+   "owner": "shieldedtech",
+   "url": "https://github.com/shieldedtech/spike-gpu-prover",
+   "repo": "shieldedtech/spike-gpu-prover",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Nodes, indexers & proving",
+   "level": "Advanced",
+   "desc": "Prototype GPU backends for midnight-proofs (MSM, FFT and quotient) behind midnight-zk's accelerator hooks, with benchmarks. Not for production.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 1,
+   "updated": "2026-11",
+   "archived": false,
+   "pushed": "2026-11-26"
+  },
+  {
+   "name": "Sig Network examples",
+   "owner": "sig-net",
+   "url": "https://github.com/sig-net/midnight-examples",
+   "repo": "sig-net/midnight-examples",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Examples & starters",
+   "level": "Advanced",
+   "desc": "Experimental contracts that act on other chains through Sig Network's MPC. The first is an ERC-20 vault that holds, swaps and lends tokens on an EVM chain.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 8,
+   "updated": "2026-12",
+   "archived": false,
+   "network": "Local devnet",
+   "pushed": "2026-12-07"
+  },
+  {
+   "name": "midnight-contract-upgradability",
+   "owner": "w3i-global",
+   "url": "https://github.com/w3i-global/midnight-contract-upgradability",
+   "repo": "w3i-global/midnight-contract-upgradability",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Examples & starters",
+   "level": "Intermediate",
+   "desc": "Research harness for contract maintenance: deploys a counter with a Contract Maintenance Authority, with a v2 for testing verifier-key replacement and authority rotation.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 2,
+   "updated": "2026-11",
+   "archived": false,
+   "network": "Preview, Preprod",
+   "pushed": "2026-11-19"
+  },
+  {
+   "name": "midnight-alice-to-bob",
+   "owner": "w3i-global",
+   "url": "https://github.com/w3i-global/midnight-alice-to-bob",
+   "repo": "w3i-global/midnight-alice-to-bob",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Examples & starters",
+   "level": "Beginner",
+   "desc": "CLI that sets up two wallets with WalletFacade, syncs them and sends unshielded NIGHT from one to the other.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-11",
+   "archived": false,
+   "network": "Preview",
+   "pushed": "2026-11-19"
+  },
+  {
+   "name": "midnight-cli-tools",
+   "owner": "vacuumlabs",
+   "url": "https://github.com/vacuumlabs/midnight-cli-tools",
+   "repo": "vacuumlabs/midnight-cli-tools",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Examples & starters",
+   "level": "Intermediate",
+   "desc": "Vacuumlabs' learning compendium of small tools, libraries and contracts, each showing one Midnight concept. Not for production.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-11",
+   "archived": false,
+   "network": "Local devnet",
+   "pushed": "2026-11-02"
+  },
+  {
+   "name": "midnight-contracts",
+   "owner": "eddalabs",
+   "url": "https://github.com/eddalabs/midnight-contracts",
+   "repo": "eddalabs/midnight-contracts",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Examples & starters",
+   "level": "Beginner",
+   "desc": "Catalog of standalone Compact contracts, each with witnesses, an in-memory simulator, Vitest tests and a beginner walkthrough.",
+   "official": false,
+   "start": 0,
+   "note": "Pins compiler 0.31.0 (ledger 8). Expect changes before you deploy it on today's networks.",
+   "tags": [],
+   "links": [],
+   "stars": 6,
+   "updated": "2026-08",
+   "archived": false,
+   "pushed": "2026-08-25"
   }
  ]
 }

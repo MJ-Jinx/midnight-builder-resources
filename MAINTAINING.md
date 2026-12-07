@@ -24,6 +24,8 @@ GitHub can start scheduled jobs a few minutes late. Every job can also be run by
    - Renamed repos: when the GitHub API's `full_name` differs from an entry's `repo`, update `repo`, `owner`, `url` and `name`.
    - Entries marked `unavailable` for four weeks or more: remove them.
    - An open `broken-links` issue: fix or remove each link, then close the issue in the pull request.
+   - Network labels: an entry with a `network` value is shown as **Not on Mainnet yet**. When a project's README or site says it now runs on Mainnet, remove the value. Give new DApps, demos and starters a value when their README says they run only on Preview, Preprod, Stagenet or a local devnet, or are still in development.
+   - Midnight City tab (`city`): check that each site still loads and still asks for no seed phrase or private key. Add new City projects only after the same check, and describe what they do without naming the people behind them.
 3. **Wording rules.**
    - Neutral and factual. No "we use", no endorsements, no comparisons that rank projects against each other.
    - Never call a project dead or abandoned. The archived flag from GitHub says it.

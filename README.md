@@ -2,7 +2,7 @@
 
 # Midnight Builder Resources
 
-A setup guide for Claude Code in VS Code, plus a searchable catalog of 370+ repos, tools and Midnight Improvement Proposals for building on Cardano and Midnight.
+A setup guide for Claude Code in VS Code, plus a searchable catalog of 390+ repos, tools and Midnight Improvement Proposals for building on Cardano and Midnight.
 
 **Read it here: https://mj-jinx.github.io/midnight-builder-resources/**
 
@@ -12,12 +12,13 @@ A setup guide for Claude Code in VS Code, plus a searchable catalog of 370+ repo
 ## What's inside
 
 - **Setup guide:** Windows (WSL), macOS and Linux. It covers VS Code extensions, Node, the Compact toolchain, the proof server, Aiken, Claude Code plugins and skills, MCP servers, wallets, faucets and first builds, plus watch-outs.
-- **All tools tab (the page opens here):** every catalog entry in one list, grouped by section (Midnight, Cardano, AI tools) with a section filter.
-- **Midnight tab:** official repos, community tools and DApps, every MIP, and the projects listed in Midnight Awesome DApps.
+- **All tools tab (the page opens here):** every catalog entry in one list, grouped by section (Midnight, Midnight City, Cardano, AI tools) with a section filter.
+- **Midnight tab:** official repos, community tools and DApps, every MIP, the projects listed in Midnight Awesome DApps, and the GitHub repos of projects in the official [ecosystem catalog](https://midnight.network/ecosystem-catalog).
+- **Midnight City tab:** the official links for Midnight City, Midnight's simulation city run by AI agents, plus guides, agent kits, shops and stats made by City players.
 - **Cardano tab:** languages, SDKs, chain APIs, infrastructure, DEXs, lending, oracles and research.
 - **AI tools tab:** Claude Code plugins, agent skills and MCP servers for both chains.
-- **Labels:** every entry is marked **Official** (published by the chain's own organizations: Midnight, Cardano Foundation, Intersect, IOG) or **Community** (everyone else, listed but not audited), plus a category and a complexity level (Beginner, Intermediate or Advanced).
-- **Search and filters:** search across everything, then filter by source, level and category. A search can be shared as a link, for example `?q=oracle`.
+- **Labels:** every entry is marked **Official** (published by the chain's own organizations: Midnight, Cardano Foundation, Intersect, IOG) or **Community** (everyone else, listed but not audited), plus a category and a complexity level (Beginner, Intermediate or Advanced). Entries that run only on a test network (Preview, Preprod, Stagenet) or a local devnet, or are still in development, carry an amber **Not on Mainnet yet** label that says where they run.
+- **Search and filters:** search across everything, then filter by source, level, network and category. A search can be shared as a link, for example `?q=oracle`, and `?net=not` opens the list with only the entries that are not on Mainnet yet.
 - **Sorting:** **Recommended** (the default) or **Latest updated**, which lists entries by their last GitHub push, newest first. Entries without a GitHub repo come last. Share it as a link with `?sort=updated`, for example `?sort=updated#all`.
 
 ## Updating
@@ -43,9 +44,10 @@ The page is `index.html`. The catalog is `data/catalog.json`, and each entry loo
 }
 ```
 
-- **`tab`** is `midnight`, `cardano` or `ai`, and `category` must be one of that tab's categories listed at the top of the file.
+- **`tab`** is `midnight`, `city` (Midnight City), `cardano` or `ai`, and `category` must be one of that tab's categories listed at the top of the file.
 - **`also` and `alsoCategory`** show an entry on a second tab.
 - **`start`** is a rank: a number from 1 puts the entry in the tab's "Start here" cards in that order, and `0` leaves it out.
+- **`network`** marks an entry that is **not on Mainnet yet** and says where it runs instead, for example `"Preprod"`, `"Preview, Preprod"`, `"Local devnet"`, `"Stagenet"` or `"In development"`. Leave it out for entries on Mainnet and for libraries, docs and tools where it doesn't apply. Base it on the project's own README or site, and remove it once the project says it runs on Mainnet.
 - **`note`** shows a warning line under the entry. **`tags`** add extra chips, and **`links`** add extra links next to the entry.
 - **`stars`, `updated`, `pushed`, `archived` and `unavailable`** are filled in by the weekly refresh, so you don't need to set them by hand.
 
