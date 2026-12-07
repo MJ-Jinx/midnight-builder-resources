@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Cardano &amp; Midnight Starter Kit</title>
+<title>Midnight Builder Resources</title>
 <meta name="description" content="Setup guide plus a searchable catalog of skills, plugins, MCP servers, repos and MIPs for building on Cardano and Midnight.">
-<meta property="og:title" content="Cardano &amp; Midnight Starter Kit">
+<meta property="og:title" content="Midnight Builder Resources">
 <meta property="og:description" content="Skills, plugins, MCP servers and repos for building on Cardano and Midnight, with a Claude Code + VS Code setup guide.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://mj-jinx.github.io/cardano-midnight-starter-kit/">
-<meta property="og:image" content="https://mj-jinx.github.io/cardano-midnight-starter-kit/og-image.png?v=20261205">
+<meta property="og:url" content="https://mj-jinx.github.io/midnight-builder-resources/">
+<meta property="og:image" content="https://mj-jinx.github.io/midnight-builder-resources/og-image.png?v=20261207">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
-<meta property="og:image:alt" content="Cardano &amp; Midnight Starter Kit: skills, plugins, MCP servers and repos, plus a setup guide for Claude Code in VS Code.">
+<meta property="og:image:alt" content="Midnight Builder Resources: gold BUILDER lettering on a starry night sky, with the Midnight logo.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Cardano &amp; Midnight Starter Kit">
+<meta name="twitter:title" content="Midnight Builder Resources">
 <meta name="twitter:description" content="Skills, plugins, MCP servers and repos for building on Cardano and Midnight, with a Claude Code + VS Code setup guide.">
-<meta name="twitter:image" content="https://mj-jinx.github.io/cardano-midnight-starter-kit/og-image.png?v=20261205">
+<meta name="twitter:image" content="https://mj-jinx.github.io/midnight-builder-resources/og-image.png?v=20261207">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -270,10 +270,10 @@ footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line);
   </div>
   <div class="for">For <span class="pill pill-b"><span aria-hidden="true">&lt;&gt;</span>Builders</span> &amp; <span class="pill pill-ai"><span aria-hidden="true">&#10022;</span>AI users</span></div>
   <div class="hero-main">
-    <h1>Cardano <span class="amp">&amp;</span> Midnight<br>Starter Kit</h1>
+    <h1>Midnight <span class="amp">Builder</span><br>Resources</h1>
     <p class="hero-sub">Setup guide for Claude Code<br class="d"> in VS Code, plus <strong>370+ repos,<br class="d"> tools &amp; MIPs</strong>.</p>
   </div>
-  <p class="notice" role="note"><strong>Disclaimer.</strong> This is a starter kit for learning, not an endorsement or an audit. Check every repo, tool and command yourself before you use it. This space changes fast: projects get updated, abandoned or compromised without notice, and entries here can go out of date. You use anything listed here at your own risk, and the author accepts no responsibility for any loss, damage or other outcome. Nothing here is financial, legal or security advice.</p>
+  <p class="notice" role="note"><strong>Disclaimer.</strong> This is a resource list for learning, not an endorsement or an audit. Check every repo, tool and command yourself before you use it. This space changes fast: projects get updated, abandoned or compromised without notice, and entries here can go out of date. You use anything listed here at your own risk, and the author accepts no responsibility for any loss, damage or other outcome. Nothing here is financial, legal or security advice.</p>
 </header>
 
 <nav class="bar" aria-label="Sections">
@@ -356,7 +356,7 @@ claude --version</pre></div>
 <span class="c"># restart the terminal, then pin the compiler version from the support matrix</span>
 compact update 0.37.0
 compact compile --version</pre></div>
-      <p class="note">As of 5 Dec 2026, 0.37.0 (Compact language 0.29) is the compiler the support matrix lists for Preview, Preprod and Mainnet, which all run ledger 9. The matrix moved to it on 4 Dec 2026, together with Midnight.js 6.0.0 and Compact runtime 0.22.0, and the official examples pin the same set. If you already build with 0.36.x, read the <a href="#watch">watch-outs</a> before you switch. Check the <a href="https://docs.midnight.network/relnotes/support-matrix" target="_blank" rel="noopener">support matrix</a> first. A bare <code>compact update</code> takes the newest release, which can be ahead of the public networks.</p>
+      <p class="note">As of 7 Dec 2026, 0.37.0 (Compact language 0.29) is the compiler the support matrix lists for Preview, Preprod and Mainnet, which all run ledger 9. The matrix moved to it on 4 Dec 2026, together with Midnight.js 6.0.0 and Compact runtime 0.22.0, and the official examples pin the same set. If you already build with 0.36.x, read the <a href="#watch">watch-outs</a> before you switch. Check the <a href="https://docs.midnight.network/relnotes/support-matrix" target="_blank" rel="noopener">support matrix</a> first. A bare <code>compact update</code> takes the newest release, which can be ahead of the public networks.</p>
       <p class="note warn"><code>compact compile +&lt;version&gt;</code> only <em>selects</em> a version you already have. Run <code>compact update &lt;version&gt;</code> first, or the build fails on a clean machine.</p>
     </div></li>
 
@@ -442,7 +442,7 @@ npm run env:up           <span class="c"># local Midnight network in Docker; no 
 npm run wait:dust
 npm run test:local
 npm run env:down</pre></div>
-      <p>Next, work through the <a href="https://github.com/midnightntwrk/midnight-examples#learning-path" target="_blank" rel="noopener">learning path</a> in order: hello-world, private-party, battleship, private-tip-jar, shielded-chips, zk-loan, then leaderboard to deploy a browser DApp to Vercel. The old <code>create-mn-app</code> scaffolder is archived. Its successor, <code>mnkit</code>, lives in the same repo. npm has release candidates on the <code>next</code> tag (0.2.0-rc.3 on 5 Dec 2026), but a plain <code>npx mnkit</code> still gets a placeholder, so wait for the first full release.</p>
+      <p>Next, work through the <a href="https://github.com/midnightntwrk/midnight-examples#learning-path" target="_blank" rel="noopener">learning path</a> in order: hello-world, private-party, battleship, private-tip-jar, shielded-chips, zk-loan, then leaderboard to deploy a browser DApp to Vercel. The old <code>create-mn-app</code> scaffolder is archived. Its successor, <code>mnkit</code>, lives in the same repo. npm has release candidates on the <code>next</code> tag (0.2.0-rc.4 on 7 Dec 2026), but a plain <code>npx mnkit</code> still gets a placeholder, so wait for the first full release.</p>
       <p><b>Cardano</b>: an Aiken validator, plus MeshJS for off-chain transaction building:</p>
       <div class="code"><pre>aiken new my-org/hello
 cd hello
@@ -461,7 +461,7 @@ npm install @meshsdk/core</pre></div>
     <li><strong>A recompile can change a deployed contract's verifier keys.</strong>The contract keeps its address. Its maintenance authority replaces the changed keys, so there is no redeploy. A contract deployed without a maintenance authority can't do that: keep its 0.36.x build and Midnight.js 5 for it, or deploy it again as a new contract. Leave the build output of contracts deployed before ledger 9 as it is.</li>
     <li><strong>Midnight.js 5 and 6 break ledger 8 code.</strong>Both are ESM only, and so is the Compact.js they use. <code>setNetworkId()</code> is gone, so pass <code>networkId</code> in <code>providers.config</code>. Subscriptions without an offset no longer replay history, so pass offset 0 if you need it. See the <a href="https://docs.midnight.network/relnotes/overview" target="_blank" rel="noopener">release notes</a>.</li>
     <li><strong>Midnight.js 6 is published only under the <code>@midnightntwrk</code> npm scope (no hyphen).</strong>The older <code>@midnight-ntwrk/midnight-js-*</code> names stop at 5.0.1, so rename the scope in <code>package.json</code> and in every import. testkit-js, Compact.js, the wallet SDK, <code>ledger-v9</code> and the DApp Connector API (4.1.0) are under <code>@midnightntwrk</code> as well. <code>compact-runtime</code> stays under <code>@midnight-ntwrk</code>, because compiled contracts import it by that name. Pin the versions the support matrix lists, not the newest.</li>
-    <li><strong>Project templates from AI plugins can be one release behind.</strong>On 5 Dec 2026 the midnight-expert templates behind <code>/compact-cli-dev:init</code> and <code>/midnight-dapp-dev:init</code> still pinned Midnight.js 5.0.1, which goes with compiler 0.36.x and Compact runtime 0.21.0. Check a generated <code>package.json</code> against the support matrix. Then either build that project with the compiler its pins match, or move all its pins to the new set together.</li>
+    <li><strong>Project templates from AI plugins can be one release behind.</strong>On 7 Dec 2026 the midnight-expert templates behind <code>/compact-cli-dev:init</code> and <code>/midnight-dapp-dev:init</code> still pinned Midnight.js 5.0.1, which goes with compiler 0.36.x and Compact runtime 0.21.0. Check a generated <code>package.json</code> against the support matrix. Then either build that project with the compiler its pins match, or move all its pins to the new set together.</li>
     <li><strong>A successful <code>compact</code> run on Windows proves nothing.</strong>It's the NTFS tool, and it exits 0. Run <code>which compact</code> inside WSL to confirm you're using the real one.</li>
     <li><strong>Pin compiler versions explicitly.</strong>Run <code>compact update &lt;v&gt;</code> before <code>compact compile +&lt;v&gt;</code>, and match the support matrix, not the newest release. <code>compact update &lt;v&gt;</code> also makes that version the default for every project on the machine. A project that needs another installed version can name it with <code>compact compile +&lt;v&gt;</code>.</li>
     <li><strong>The cardano-dev-skills plugin bundles a lot of third-party documentation.</strong>Its own supply-chain notes list prompt injection through those docs as a risk. You can copy only the skills you need.</li>
@@ -513,9 +513,9 @@ npm install @meshsdk/core</pre></div>
 </main>
 
 <footer>
-  <strong>Disclaimer:</strong> This is a starter kit for learning, not an endorsement or an audit. Check every repo, tool and command yourself before you use it. This space changes fast: projects get updated, abandoned or compromised without notice, and entries here can go out of date. You use anything listed here at your own risk, and the author accepts no responsibility for any loss, damage or other outcome. Nothing here is financial, legal or security advice.<br><br>
-  Catalog data lives in <code>data/catalog.json</code>. Stars, last-updated dates and archived status refresh weekly from GitHub, and every link is checked weekly.
-  Source and fixes: <a href="https://github.com/MJ-Jinx/cardano-midnight-starter-kit" target="_blank" rel="noopener">github.com/MJ-Jinx/cardano-midnight-starter-kit</a>. Open an issue or pull request if something is out of date.
+  <strong>Disclaimer:</strong> This is a resource list for learning, not an endorsement or an audit. Check every repo, tool and command yourself before you use it. This space changes fast: projects get updated, abandoned or compromised without notice, and entries here can go out of date. You use anything listed here at your own risk, and the author accepts no responsibility for any loss, damage or other outcome. Nothing here is financial, legal or security advice.<br><br>
+  Catalog data lives in <code>data/catalog.json</code>. Stars, last-updated dates and archived status refresh from GitHub every Monday, and every link is checked weekly.
+  Source and fixes: <a href="https://github.com/MJ-Jinx/midnight-builder-resources" target="_blank" rel="noopener">github.com/MJ-Jinx/midnight-builder-resources</a>. Open an issue or pull request if something is out of date.
 </footer>
 </div>
 

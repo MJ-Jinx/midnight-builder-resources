@@ -1,0 +1,37 @@
+name: Version check
+
+on:
+  schedule:
+    - cron: "0 0 * * 1" # Mondays 00:00 UTC = 08:00 China Standard Time
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  versions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Compare the guide's versions with upstream
+        id: check
+        run: |
+          python3 scripts/check_versions.py > version-report.md
+          cat version-report.md >> "$GITHUB_STEP_SUMMARY"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Open or update the version issue
+        if: steps.check.outputs.drift == 'true'
+        run: |
+          gh label create versions --color FBCA04 --description "The guide's versions are behind upstream" --force
+          n=$(gh issue list --label versions --state open --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then
+            gh issue edit "$n" --body-file version-report.md
+          else
+            gh issue create --title "Version updates to review" --label versions --body-file version-report.md
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

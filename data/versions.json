@@ -1,0 +1,26 @@
+{
+  "$comment": "The versions the setup guide in index.html states today. scripts/check_versions.py compares them with the upstream sources every Monday. When you change a version in the guide, change it here in the same commit.",
+  "checked": "2026-12-07",
+  "supportMatrix": {
+    "compiler": "0.37.0",
+    "language": "0.29",
+    "compactRuntime": "0.22.0",
+    "midnightJs": "6.0.0",
+    "walletSdk": "2.0.1",
+    "proofServer": "9.0.2",
+    "dappConnectorApi": "4.1.0"
+  },
+  "examples": {
+    "compiler": "0.37.0",
+    "language": "0.29",
+    "npmMin": "11.17"
+  },
+  "mnkit": {
+    "latest": "0.0.1",
+    "next": "0.2.0-rc.4"
+  },
+  "midnightExpertTemplates": {
+    "midnightJs": "5.0.1"
+  },
+  "midskillsMcpOnNpm": false
+}

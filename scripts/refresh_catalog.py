@@ -11,7 +11,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN")
 
 
 def get_repo(full_name):
-    req = urllib.request.Request(f"https://api.github.com/repos/{full_name}", headers={"Accept": "application/vnd.github+json", "User-Agent": "starter-kit-refresh"})
+    req = urllib.request.Request(f"https://api.github.com/repos/{full_name}", headers={"Accept": "application/vnd.github+json", "User-Agent": "midnight-builder-resources-refresh"})
     if TOKEN:
         req.add_header("Authorization", f"Bearer {TOKEN}")
     try:
