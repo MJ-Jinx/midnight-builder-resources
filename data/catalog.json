@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "tabs": {
   "midnight": {
    "label": "Midnight",
@@ -77,7 +77,7 @@
    "stars": 48,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "cardano-dev-skills",
@@ -99,7 +99,7 @@
    "stars": 42,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "edda-marketplace",
@@ -167,10 +167,10 @@
      "url": "https://skills.sh"
     }
    ],
-   "stars": 42540,
+   "stars": 42660,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "taste-skill",
@@ -202,7 +202,7 @@
      "url": "https://tasteskill.dev"
     }
    ],
-   "stars": 126251,
+   "stars": 126621,
    "updated": "2026-12",
    "archived": false,
    "pushed": "2026-12-04"
@@ -422,7 +422,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 977,
+   "stars": 979,
    "updated": "2026-12",
    "archived": false,
    "pushed": "2026-12-06"
@@ -489,9 +489,9 @@
    "tags": [],
    "links": [],
    "stars": 2,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-26"
+   "pushed": "2026-12-06"
   },
   {
    "name": "Cardano Developer Portal",
@@ -552,7 +552,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 445,
+   "stars": 446,
    "updated": "2026-12",
    "archived": false,
    "pushed": "2026-12-06"
@@ -695,7 +695,7 @@
    "stars": 1637,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-06"
   },
   {
    "name": "tx3",
@@ -1030,7 +1030,7 @@
    "stars": 81,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "blaze-cardano",
@@ -1423,9 +1423,9 @@
    "tags": [],
    "links": [],
    "stars": 138,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-24"
+   "pushed": "2026-12-07"
   },
   {
    "name": "blockfrost-js",
@@ -1557,7 +1557,7 @@
    "stars": 25,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-06"
   },
   {
    "name": "boros",
@@ -1772,10 +1772,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 3173,
+   "stars": 3172,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "guild-operators",
@@ -1819,7 +1819,7 @@
    "stars": 297,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "cardano-ledger",
@@ -1841,7 +1841,7 @@
    "stars": 298,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "mithril",
@@ -1863,7 +1863,7 @@
    "stars": 155,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "cardano-base",
@@ -2189,7 +2189,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 576,
+   "stars": 578,
    "updated": "2026-11",
    "archived": false,
    "pushed": "2026-11-28"
@@ -2478,7 +2478,7 @@
    "stars": 16,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-06"
   },
   {
    "name": "minswap-dex-v2",
@@ -2786,7 +2786,7 @@
    "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "sdk-example",
@@ -3533,7 +3533,7 @@
    "stars": 339,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "ouroboros-leios",
@@ -3555,7 +3555,7 @@
    "stars": 64,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midgard",
@@ -3577,7 +3577,7 @@
    "stars": 26,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "peras-design",
@@ -3739,7 +3739,7 @@
    "stars": 52,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "servicedesk",
@@ -3761,7 +3761,7 @@
    "stars": 7,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-architecture",
@@ -3805,7 +3805,7 @@
    "stars": 1,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "Awesome Midnight",
@@ -3922,7 +3922,7 @@
    "stars": 4,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "example-counter",
@@ -4472,7 +4472,7 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-zkir",
@@ -4516,7 +4516,7 @@
    "stars": 40,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "effectstream",
@@ -4591,7 +4591,7 @@
    "stars": 6,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "sdk",
@@ -4810,7 +4810,7 @@
    "stars": 11,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-06"
   },
   {
    "name": "1AM-app-registery",
@@ -4852,9 +4852,9 @@
    "tags": [],
    "links": [],
    "stars": 9,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-21"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-dust-generator",
@@ -4898,7 +4898,7 @@
    "stars": 3,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "passport-demo",
@@ -4990,10 +4990,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 72,
+   "stars": 73,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-zk",
@@ -5037,7 +5037,7 @@
    "stars": 50,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "Nightstream",
@@ -5056,10 +5056,10 @@
    "note": "Research code. Its README says it is not production-ready and has not had an independent audit.",
    "tags": [],
    "links": [],
-   "stars": 42,
+   "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-03"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-node-docker",
@@ -5103,7 +5103,7 @@
    "stars": 32,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-ledger",
@@ -5125,7 +5125,7 @@
    "stars": 29,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-local-dev",
@@ -5213,7 +5213,7 @@
    "stars": 4,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-06"
   },
   {
    "name": "midnight-proof-server",
@@ -5279,7 +5279,7 @@
    "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "compact-tools",
@@ -5367,7 +5367,7 @@
    "stars": 5,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-07"
   },
   {
    "name": "compact-lsp",
@@ -6555,7 +6555,7 @@
    "stars": 56,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-nft-standard",
@@ -6841,7 +6841,7 @@
    "stars": 7,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-bank",
@@ -7501,7 +7501,7 @@
    "stars": 3,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-07"
   },
   {
    "name": "zkTanitID",
