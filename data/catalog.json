@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "tabs": {
   "midnight": {
    "label": "Midnight",
@@ -83,10 +83,10 @@
      "url": "https://midnightntwrk.expert"
     }
    ],
-   "stars": 48,
+   "stars": 49,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-11"
   },
   {
    "name": "cardano-dev-skills",
@@ -108,7 +108,7 @@
    "stars": 42,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "edda-marketplace",
@@ -176,10 +176,10 @@
      "url": "https://skills.sh"
     }
    ],
-   "stars": 42660,
+   "stars": 43629,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "taste-skill",
@@ -211,10 +211,10 @@
      "url": "https://tasteskill.dev"
     }
    ],
-   "stars": 126621,
+   "stars": 129143,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-14"
   },
   {
    "name": "Midnight-Skills",
@@ -233,10 +233,10 @@
    "note": "Its Claude Code plugin sends anonymous skill-usage events (opt out with MIDSKILLS_TELEMETRY=0). Its README's midskills-mcp server is not on npm yet, so do not run npx midskills-mcp.",
    "tags": [],
    "links": [],
-   "stars": 21,
+   "stars": 22,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-01"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-skill",
@@ -431,10 +431,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 979,
+   "stars": 984,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-12"
   },
   {
    "name": "cardano-mcp",
@@ -562,10 +562,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 446,
+   "stars": 447,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-08"
   },
   {
    "name": "docs-cardano-org",
@@ -683,7 +683,7 @@
    "stars": 591,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-14"
   },
   {
    "name": "plutus",
@@ -705,7 +705,7 @@
    "stars": 1637,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-14"
   },
   {
    "name": "tx3",
@@ -725,9 +725,9 @@
    "tags": [],
    "links": [],
    "stars": 69,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-22"
+   "pushed": "2026-12-13"
   },
   {
    "name": "stdlib",
@@ -883,10 +883,10 @@
      "url": "https://meshjs.dev"
     }
    ],
-   "stars": 272,
+   "stars": 271,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-14"
   },
   {
    "name": "pycardano",
@@ -974,7 +974,7 @@
    "stars": 204,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-10"
   },
   {
    "name": "cardano-multiplatform-lib",
@@ -1040,7 +1040,7 @@
    "stars": 81,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-13"
   },
   {
    "name": "blaze-cardano",
@@ -1082,9 +1082,9 @@
    "tags": [],
    "links": [],
    "stars": 35,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-28"
+   "pushed": "2026-12-08"
   },
   {
    "name": "message-signing",
@@ -1388,10 +1388,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 286,
-   "updated": "2026-11",
+   "stars": 287,
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-28"
+   "pushed": "2026-12-08"
   },
   {
    "name": "dolos",
@@ -1413,7 +1413,7 @@
    "stars": 140,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-14"
   },
   {
    "name": "kupo",
@@ -1435,7 +1435,7 @@
    "stars": 138,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-10"
   },
   {
    "name": "blockfrost-js",
@@ -1567,7 +1567,7 @@
    "stars": 25,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-13"
   },
   {
    "name": "boros",
@@ -1633,7 +1633,7 @@
    "stars": 12,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-10"
   },
   {
    "name": "maestro-cardano-typescript-sdk",
@@ -1782,10 +1782,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 3172,
+   "stars": 3173,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "guild-operators",
@@ -1807,7 +1807,7 @@
    "stars": 362,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-12"
   },
   {
    "name": "ouroboros-network",
@@ -1826,10 +1826,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 297,
+   "stars": 296,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-11"
   },
   {
    "name": "cardano-ledger",
@@ -1848,10 +1848,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 298,
+   "stars": 297,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "mithril",
@@ -1873,7 +1873,7 @@
    "stars": 155,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "cardano-base",
@@ -1895,7 +1895,7 @@
    "stars": 106,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-12"
   },
   {
    "name": "cardano-cli",
@@ -1917,7 +1917,7 @@
    "stars": 73,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-14"
   },
   {
    "name": "partner-chains",
@@ -2024,7 +2024,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 70,
+   "stars": 71,
    "updated": "2026-11",
    "archived": false,
    "pushed": "2026-11-18"
@@ -2199,10 +2199,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 578,
-   "updated": "2026-11",
+   "stars": 580,
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-28"
+   "pushed": "2026-12-14"
   },
   {
    "name": "cardano-token-registry",
@@ -2221,10 +2221,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 305,
+   "stars": 306,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-01"
+   "pushed": "2026-12-08"
   },
   {
    "name": "treasury-contracts",
@@ -2244,9 +2244,9 @@
    "tags": [],
    "links": [],
    "stars": 9,
-   "updated": "2026-10",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-10-13"
+   "pushed": "2026-12-09"
   },
   {
    "name": "cbor-sets-spec",
@@ -2464,9 +2464,9 @@
    "tags": [],
    "links": [],
    "stars": 19,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-28"
+   "pushed": "2026-12-12"
   },
   {
    "name": "charli3-dendrite",
@@ -2488,7 +2488,7 @@
    "stars": 16,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-13"
   },
   {
    "name": "minswap-dex-v2",
@@ -2796,7 +2796,7 @@
    "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-12"
   },
   {
    "name": "sdk-example",
@@ -3544,7 +3544,7 @@
    "stars": 339,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "ouroboros-leios",
@@ -3566,7 +3566,7 @@
    "stars": 64,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-14",
    "network": "In development"
   },
   {
@@ -3589,7 +3589,7 @@
    "stars": 26,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-12"
   },
   {
    "name": "peras-design",
@@ -3678,7 +3678,7 @@
    "stars": 114,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-10"
   },
   {
    "name": "midnight-sdk",
@@ -3752,7 +3752,7 @@
    "stars": 52,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "servicedesk",
@@ -3774,7 +3774,7 @@
    "stars": 7,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-10"
   },
   {
    "name": "midnight-architecture",
@@ -3818,7 +3818,7 @@
    "stars": 1,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "Awesome Midnight",
@@ -3936,7 +3936,7 @@
    "stars": 4,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07",
+   "pushed": "2026-12-14",
    "network": "Local, Preview, Preprod"
   },
   {
@@ -4025,7 +4025,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 15,
+   "stars": 16,
    "updated": "2026-08",
    "archived": false,
    "pushed": "2026-08-18"
@@ -4096,7 +4096,7 @@
    "stars": 5,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-01",
+   "pushed": "2026-12-14",
    "network": "Local, Preview, Preprod"
   },
   {
@@ -4454,10 +4454,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 48,
+   "stars": 49,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-11"
   },
   {
    "name": "setup-compact-action",
@@ -4501,7 +4501,7 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-zkir",
@@ -4520,10 +4520,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 1,
+   "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-02"
+   "pushed": "2026-12-11"
   },
   {
    "name": "midnight-js",
@@ -4542,10 +4542,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 40,
+   "stars": 41,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "effectstream",
@@ -4620,7 +4620,7 @@
    "stars": 6,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "sdk",
@@ -4684,9 +4684,9 @@
    "tags": [],
    "links": [],
    "stars": 3,
-   "updated": "2026-10",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-10-21"
+   "pushed": "2026-12-10"
   },
   {
    "name": "midnight-mobile-sdk",
@@ -4706,9 +4706,9 @@
    "tags": [],
    "links": [],
    "stars": 2,
-   "updated": "2026-09",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-09-02"
+   "pushed": "2026-12-11"
   },
   {
    "name": "DPP-SDK",
@@ -4792,10 +4792,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 22,
+   "stars": 23,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-wallet",
@@ -4817,7 +4817,7 @@
    "stars": 16,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-14"
   },
   {
    "name": "moth-wallet",
@@ -4839,7 +4839,7 @@
    "stars": 11,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06",
+   "pushed": "2026-12-14",
    "network": "Preprod by default"
   },
   {
@@ -4860,9 +4860,9 @@
    "tags": [],
    "links": [],
    "stars": 8,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-20"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-cli",
@@ -4929,7 +4929,7 @@
    "stars": 3,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "passport-demo",
@@ -4949,9 +4949,9 @@
    "tags": [],
    "links": [],
    "stars": 2,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-03",
+   "pushed": "2026-12-07",
    "network": "Stagenet"
   },
   {
@@ -5022,10 +5022,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 73,
+   "stars": 72,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-zk",
@@ -5044,10 +5044,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 70,
+   "stars": 71,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-14"
   },
   {
    "name": "Starstream",
@@ -5066,10 +5066,10 @@
    "note": "Research code.",
    "tags": [],
    "links": [],
-   "stars": 50,
+   "stars": 49,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "Nightstream",
@@ -5088,10 +5088,10 @@
    "note": "Research code. Its README says it is not production-ready and has not had an independent audit.",
    "tags": [],
    "links": [],
-   "stars": 0,
+   "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-node-docker",
@@ -5132,10 +5132,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 32,
+   "stars": 33,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-ledger",
@@ -5157,7 +5157,7 @@
    "stars": 29,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-local-dev",
@@ -5246,7 +5246,7 @@
    "stars": 4,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06"
+   "pushed": "2026-12-10"
   },
   {
    "name": "midnight-proof-server",
@@ -5313,7 +5313,7 @@
    "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "compact-tools",
@@ -5335,7 +5335,7 @@
    "stars": 5,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-10"
   },
   {
    "name": "compact.vim",
@@ -5401,7 +5401,7 @@
    "stars": 5,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-13"
   },
   {
    "name": "compact-lsp",
@@ -5736,7 +5736,7 @@
    "stars": 23,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-11"
   },
   {
    "name": "mip-0018-midnight-contracts",
@@ -6589,10 +6589,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 56,
+   "stars": 57,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-nft-standard",
@@ -6837,7 +6837,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 13,
+   "stars": 14,
    "updated": "2026-03",
    "archived": false,
    "pushed": "2026-03-05"
@@ -6885,7 +6885,7 @@
    "stars": 7,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-bank",
@@ -7567,7 +7567,7 @@
    "stars": 3,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "zkTanitID",
@@ -7726,7 +7726,7 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-09"
   },
   {
    "name": "Nightroom",
@@ -7882,7 +7882,7 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 1,
+   "stars": 0,
    "updated": "2026-08",
    "archived": false,
    "pushed": "2026-08-17"
@@ -8022,7 +8022,7 @@
    "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-02"
+   "pushed": "2026-12-07"
   },
   {
    "name": "Proof-of-Age Gate",
@@ -8384,7 +8384,7 @@
    "stars": 2,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06",
+   "pushed": "2026-12-14",
    "network": "Preprod"
   },
   {
@@ -8499,7 +8499,7 @@
    "stars": 1,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-06",
+   "pushed": "2026-12-14",
    "network": "Preprod"
   },
   {
@@ -8613,7 +8613,7 @@
    "stars": 0,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-14"
   },
   {
    "name": "Attor's Counter",
@@ -8742,7 +8742,7 @@
    "updated": "2026-12",
    "archived": false,
    "network": "Testnet",
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-11"
   },
   {
    "name": "midnight-ton-bridge",
@@ -8838,7 +8838,7 @@
    "updated": "2026-12",
    "archived": false,
    "network": "In development",
-   "pushed": "2026-12-05"
+   "pushed": "2026-12-11"
   },
   {
    "name": "midnight-mobile",
@@ -8860,7 +8860,7 @@
    "stars": 1,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-03"
+   "pushed": "2026-12-07"
   },
   {
    "name": "midnight-extractor",
@@ -8936,7 +8936,7 @@
    "stars": 53,
    "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-12-04"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-verify-plugin",
@@ -8978,10 +8978,10 @@
    "note": null,
    "tags": [],
    "links": [],
-   "stars": 1,
-   "updated": "2026-11",
+   "stars": 2,
+   "updated": "2026-12",
    "archived": false,
-   "pushed": "2026-11-26"
+   "pushed": "2026-12-10"
   },
   {
    "name": "Sig Network examples",
@@ -9004,7 +9004,7 @@
    "updated": "2026-12",
    "archived": false,
    "network": "Local devnet",
-   "pushed": "2026-12-07"
+   "pushed": "2026-12-14"
   },
   {
    "name": "midnight-contract-upgradability",
@@ -9024,10 +9024,10 @@
    "tags": [],
    "links": [],
    "stars": 2,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
    "network": "Preview, Preprod",
-   "pushed": "2026-11-19"
+   "pushed": "2026-12-13"
   },
   {
    "name": "midnight-alice-to-bob",
@@ -9047,10 +9047,10 @@
    "tags": [],
    "links": [],
    "stars": 0,
-   "updated": "2026-11",
+   "updated": "2026-12",
    "archived": false,
    "network": "Preview",
-   "pushed": "2026-11-19"
+   "pushed": "2026-12-13"
   },
   {
    "name": "midnight-cli-tools",
