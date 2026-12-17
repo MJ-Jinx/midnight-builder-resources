@@ -8701,27 +8701,6 @@
    "archived": false
   },
   {
-   "name": "The Midnight Observer",
-   "owner": null,
-   "url": "https://observer.midnight-federation.org/",
-   "repo": null,
-   "tab": "city",
-   "also": null,
-   "alsoCategory": null,
-   "chain": "midnight",
-   "category": "Stats, directories & news",
-   "level": "Beginner",
-   "desc": "City news magazine with chronicles, dispatches, economy and field reports, and a live view of its editorial agents.",
-   "official": false,
-   "start": 0,
-   "note": null,
-   "tags": [],
-   "links": [],
-   "stars": null,
-   "updated": null,
-   "archived": false
-  },
-  {
    "name": "dia-midnight-oracle",
    "owner": "diadata-org",
    "url": "https://github.com/diadata-org/dia-midnight-oracle",

@@ -109,11 +109,10 @@ def main():
     except Exception as e:  # noqa: BLE001
         failed("midnight-examples", SOURCES["toolchain"], e)
 
-    # 3. mnkit (the guide says to wait for a full release).
+    # 3. mnkit (the guide names the full release on npm's latest tag; release candidates on next are not tracked).
     try:
         tags = fetch_json(SOURCES["mnkit"])
         compare("mnkit: npm latest", pins["mnkit"]["latest"], tags.get("latest"), SOURCES["mnkit"])
-        compare("mnkit: npm next", pins["mnkit"]["next"], tags.get("next"), SOURCES["mnkit"])
     except Exception as e:  # noqa: BLE001
         failed("mnkit", SOURCES["mnkit"], e)
 
@@ -150,7 +149,7 @@ def main():
 
     # 7. The page must agree with versions.json.
     for needle in (f"compact update {sm['compiler']}", f"proof-server:{sm['proofServer']}", f"Midnight.js {sm['midnightJs']}",
-                   f"language {sm['language']}", f"npm {pins['examples']['npmMin']}", pins["mnkit"]["next"]):
+                   f"language {sm['language']}", f"npm {pins['examples']['npmMin']}", f"mnkit {pins['mnkit']['latest']}"):
         if needle not in page:
             drift = True
             rows.append((f"index.html mentions `{needle}`", "expected", "missing", "**page out of step**", "index.html"))
