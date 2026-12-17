@@ -134,9 +134,9 @@
   },
   {
    "name": "cardano-agent-skills",
-   "owner": "Flux-Point-Studios",
-   "url": "https://github.com/Flux-Point-Studios/cardano-agent-skills",
-   "repo": "Flux-Point-Studios/cardano-agent-skills",
+   "owner": "Flux-Point-Labs",
+   "url": "https://github.com/Flux-Point-Labs/cardano-agent-skills",
+   "repo": "Flux-Point-Labs/cardano-agent-skills",
    "tab": "ai",
    "also": null,
    "alsoCategory": null,
@@ -3733,6 +3733,32 @@
    "archived": false
   },
   {
+   "name": "Build a cross-chain DApp with EffectStream",
+   "owner": null,
+   "url": "https://docs.midnight.network/guides/build-cross-chain-dapp-with-effectstream",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Docs & learning",
+   "level": "Advanced",
+   "desc": "Official guide: run the EVM and Midnight template, see how a rollup joins two chains without a bridge, then add a field of your own end to end.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "EffectStream repo",
+     "url": "https://github.com/effectstream/effectstream"
+    }
+   ],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
    "name": "midnight-docs",
    "owner": "midnightntwrk",
    "url": "https://github.com/midnightntwrk/midnight-docs",
@@ -3837,6 +3863,32 @@
    "note": null,
    "tags": [],
    "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "Midnight Center",
+   "owner": null,
+   "url": "https://midnightcenter.info/",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Docs & learning",
+   "level": "Beginner",
+   "desc": "Independent news site for the Midnight ecosystem: NIGHT updates, developer releases, projects, events and community discussions.",
+   "official": false,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "RSS feed",
+     "url": "https://midnightcenter.info/feed.xml"
+    }
+   ],
    "stars": null,
    "updated": null,
    "archived": false
@@ -4526,6 +4578,32 @@
    "pushed": "2026-12-11"
   },
   {
+   "name": "Midnight SDKs overview",
+   "owner": null,
+   "url": "https://docs.midnight.network/sdks",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "SDKs & libraries",
+   "level": "Beginner",
+   "desc": "Official overview of the SDKs: Midnight.js and the Wallet SDK, plus a section for libraries, tools and wallets built by the community.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "Community projects",
+     "url": "https://docs.midnight.network/sdks/community"
+    }
+   ],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
    "name": "midnight-js",
    "owner": "midnightntwrk",
    "url": "https://github.com/midnightntwrk/midnight-js",
@@ -4546,6 +4624,33 @@
    "updated": "2026-12",
    "archived": false,
    "pushed": "2026-12-14"
+  },
+  {
+   "name": "platform-js",
+   "owner": "midnightntwrk",
+   "url": "https://github.com/midnightntwrk/platform-js",
+   "repo": "midnightntwrk/platform-js",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "SDKs & libraries",
+   "level": "Intermediate",
+   "desc": "Core abstractions, utilities and types for services and libraries that work with Midnight. Midnight.js and compact-js build on it.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "npm",
+     "url": "https://www.npmjs.com/package/@midnightntwrk/platform-js"
+    }
+   ],
+   "stars": 0,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-10"
   },
   {
    "name": "effectstream",
@@ -4571,6 +4676,10 @@
     {
      "label": "Home",
      "url": "https://effectstream.github.io/home"
+    },
+    {
+     "label": "Midnight guide",
+     "url": "https://docs.midnight.network/guides/build-cross-chain-dapp-with-effectstream"
     }
    ],
    "stars": 92,
@@ -4953,6 +5062,29 @@
    "archived": false,
    "pushed": "2026-12-07",
    "network": "Stagenet"
+  },
+  {
+   "name": "midnight-passport-sdk",
+   "owner": "midnightntwrk",
+   "url": "https://github.com/midnightntwrk/midnight-passport-sdk",
+   "repo": "midnightntwrk/midnight-passport-sdk",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Wallets & DUST",
+   "level": "Advanced",
+   "desc": "Developer SDK for Midnight Passport, the seedless identity and wallet layer: onboarding, authentication, scoped grants, recovery and the DApp connector, through a user's account custody contract.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 4,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-17",
+   "network": "In development"
   },
   {
    "name": "1AM",
@@ -5983,13 +6115,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Draft · Standards proposal.",
+   "desc": "Proposed · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Draft"
+    "Proposed"
    ],
    "links": [],
    "stars": null,
@@ -6079,13 +6211,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Proposed · Standards proposal.",
+   "desc": "Accepted · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Proposed"
+    "Accepted"
    ],
    "links": [],
    "stars": null,
@@ -6103,13 +6235,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Proposed · Standards proposal.",
+   "desc": "Accepted · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Proposed"
+    "Accepted"
    ],
    "links": [],
    "stars": null,
@@ -6295,13 +6427,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Proposed · Standards proposal.",
+   "desc": "Accepted · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Proposed"
+    "Accepted"
    ],
    "links": [],
    "stars": null,
@@ -6319,13 +6451,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Proposed · Standards proposal.",
+   "desc": "Accepted · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Proposed"
+    "Accepted"
    ],
    "links": [],
    "stars": null,
@@ -6391,13 +6523,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Advanced",
-   "desc": "Draft · Core proposal.",
+   "desc": "Proposed · Core proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Draft"
+    "Proposed"
    ],
    "links": [],
    "stars": null,
@@ -6453,6 +6585,30 @@
    "archived": false
   },
   {
+   "name": "MIP-0028: Custom spend logic",
+   "owner": null,
+   "url": "https://midnightntwrk.github.io/midnight-improvement-proposals/mips/mip-0028-custom-spend-logic",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Standards & MIPs",
+   "level": "Advanced",
+   "desc": "Proposed · Core proposal.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [
+    "MIP",
+    "Proposed"
+   ],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
    "name": "MIP-0029: Midnight Agent Identity Standard (MAIS)",
    "owner": null,
    "url": "https://midnightntwrk.github.io/midnight-improvement-proposals/mips/mip-0029-midnight-agent-identity-standard",
@@ -6487,13 +6643,13 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Proposed · Standards proposal.",
+   "desc": "Accepted · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Proposed"
+    "Accepted"
    ],
    "links": [],
    "stars": null,
@@ -6559,13 +6715,85 @@
    "chain": "midnight",
    "category": "Standards & MIPs",
    "level": "Intermediate",
-   "desc": "Proposed · Standards proposal.",
+   "desc": "Accepted · Standards proposal.",
    "official": true,
    "start": 0,
    "note": null,
    "tags": [
     "MIP",
-    "Proposed"
+    "Accepted"
+   ],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "MIP-0034: Verified Warp Sync for Midnight Full Nodes",
+   "owner": null,
+   "url": "https://midnightntwrk.github.io/midnight-improvement-proposals/mips/mip-0034-verified-warp-sync",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Standards & MIPs",
+   "level": "Advanced",
+   "desc": "Draft · Networking proposal.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [
+    "MIP",
+    "Draft"
+   ],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "MIP-0035: Smaller prover key files",
+   "owner": null,
+   "url": "https://midnightntwrk.github.io/midnight-improvement-proposals/mips/mip-0035-compact-prover-keys",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Standards & MIPs",
+   "level": "Intermediate",
+   "desc": "Draft · Standards proposal.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [
+    "MIP",
+    "Draft"
+   ],
+   "links": [],
+   "stars": null,
+   "updated": null,
+   "archived": false
+  },
+  {
+   "name": "MIP-0036: Post-Quantum Note Encryption for Zswap",
+   "owner": null,
+   "url": "https://midnightntwrk.github.io/midnight-improvement-proposals/mips/mip-0036-post-quantum-note-encryption-zswap",
+   "repo": null,
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Standards & MIPs",
+   "level": "Advanced",
+   "desc": "Draft · Core proposal.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [
+    "MIP",
+    "Draft"
    ],
    "links": [],
    "stars": null,
@@ -7117,9 +7345,9 @@
   },
   {
    "name": "SilentBid",
-   "owner": "efekgpt",
-   "url": "https://github.com/efekgpt/midnight-sealed-bid-marketplace",
-   "repo": "efekgpt/midnight-sealed-bid-marketplace",
+   "owner": "efekirbas",
+   "url": "https://github.com/efekirbas/midnight-sealed-bid-marketplace",
+   "repo": "efekirbas/midnight-sealed-bid-marketplace",
    "tab": "midnight",
    "also": null,
    "alsoCategory": null,
@@ -7570,6 +7798,28 @@
    "pushed": "2026-12-14"
   },
   {
+   "name": "midnight-did-resolver",
+   "owner": "midnightntwrk",
+   "url": "https://github.com/midnightntwrk/midnight-did-resolver",
+   "repo": "midnightntwrk/midnight-did-resolver",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Identity & credentials",
+   "level": "Advanced",
+   "desc": "Resolver side of the did:midnight method: a resolver service with a REST API and browser UI, a DID manager service and a secret-storage package for local keys.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-16"
+  },
+  {
    "name": "zkTanitID",
    "owner": "carthagexlabs",
    "url": "https://github.com/carthagexlabs/zk-tanit-id",
@@ -7729,6 +7979,56 @@
    "pushed": "2026-12-09"
   },
   {
+   "name": "midnight-vc-passport",
+   "owner": "midnightntwrk",
+   "url": "https://github.com/midnightntwrk/midnight-vc-passport",
+   "repo": "midnightntwrk/midnight-vc-passport",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Identity & credentials",
+   "level": "Advanced",
+   "desc": "Digital-passport verifiable credential family as a standalone npm package: five committed claims, selective disclosure, an age-over-threshold predicate and presentation requests.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [
+    {
+     "label": "npm",
+     "url": "https://www.npmjs.com/package/@midnightntwrk/midnight-vc-passport"
+    }
+   ],
+   "stars": 2,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-17"
+  },
+  {
+   "name": "midnight-trust-registry",
+   "owner": "midnightntwrk",
+   "url": "https://github.com/midnightntwrk/midnight-trust-registry",
+   "repo": "midnightntwrk/midnight-trust-registry",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Identity & credentials",
+   "level": "Advanced",
+   "desc": "Trust policy and registry governance for Midnight identity: how issuers, verifiers and credential resources become trusted. Contract, client, API and a local demo app.",
+   "official": true,
+   "start": 0,
+   "note": null,
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-15",
+   "network": "In development"
+  },
+  {
    "name": "Nightroom",
    "owner": "Gutopro",
    "url": "https://github.com/Gutopro/nightroom",
@@ -7867,9 +8167,9 @@
   },
   {
    "name": "Midnight-ZK-Judge",
-   "owner": "efekgpt",
-   "url": "https://github.com/efekgpt/Midnight-ZK-Judge",
-   "repo": "efekgpt/Midnight-ZK-Judge",
+   "owner": "efekirbas",
+   "url": "https://github.com/efekirbas/Midnight-ZK-Judge",
+   "repo": "efekirbas/Midnight-ZK-Judge",
    "tab": "midnight",
    "also": null,
    "alsoCategory": null,
@@ -8048,9 +8348,9 @@
   },
   {
    "name": "zeroscore-midnight",
-   "owner": "efekgpt",
-   "url": "https://github.com/efekgpt/zeroscore-midnight",
-   "repo": "efekgpt/zeroscore-midnight",
+   "owner": "efekirbas",
+   "url": "https://github.com/efekirbas/zeroscore-midnight",
+   "repo": "efekirbas/zeroscore-midnight",
    "tab": "midnight",
    "also": null,
    "alsoCategory": null,
@@ -8773,6 +9073,29 @@
    "archived": false,
    "network": "Preprod",
    "pushed": "2026-04-27"
+  },
+  {
+   "name": "x402-midnight",
+   "owner": "midnightntwrk",
+   "url": "https://github.com/midnightntwrk/x402-midnight",
+   "repo": "midnightntwrk/x402-midnight",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "DeFi & payments",
+   "level": "Advanced",
+   "desc": "Proof of concept: a Midnight binding of the x402 batch-settlement scheme. An agent pays per HTTP request with off-chain vouchers against a payment channel held by a Compact contract, with public or shielded channel state.",
+   "official": true,
+   "start": 0,
+   "note": "Unaudited proof of concept. Its README says not to use it on Mainnet with real value before an external audit.",
+   "tags": [],
+   "links": [],
+   "stars": 0,
+   "updated": "2026-12",
+   "archived": false,
+   "pushed": "2026-12-17",
+   "network": "Local, Preprod"
   },
   {
    "name": "midnight-glacier-drop-sdk",

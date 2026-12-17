@@ -2,7 +2,7 @@
 
 # Midnight Builder Resources
 
-A setup guide for Claude Code in VS Code, plus a searchable catalog of 390+ repos, tools and Midnight Improvement Proposals for building on Cardano and Midnight.
+A setup guide for Claude Code in VS Code, plus a searchable catalog of 410+ repos, tools and Midnight Improvement Proposals for building on Cardano and Midnight.
 
 **Read it here: https://mj-jinx.github.io/midnight-builder-resources/**
 
