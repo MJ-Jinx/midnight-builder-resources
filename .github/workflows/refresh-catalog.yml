@@ -2,7 +2,7 @@ name: Refresh catalog
 
 on:
   schedule:
-    - cron: "0 0 * * 1" # Mondays 00:00 UTC = 08:00 China Standard Time (UTC+8, no daylight saving)
+    - cron: "0 0 * * 0" # Sundays 00:00 UTC = 08:00 China Standard Time (UTC+8, no daylight saving). GitHub often starts it hours late, so it runs the day before the Monday refresh agent.
   workflow_dispatch:
 
 permissions:

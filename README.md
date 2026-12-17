@@ -55,12 +55,12 @@ Edit the file on GitHub with the pencil icon or locally, then commit to `main`. 
 
 ## Automatic upkeep
 
-Everything runs on Mondays at 08:00 China Standard Time (00:00 UTC):
+The three GitHub workflows run on Sundays at 08:00 China Standard Time (00:00 UTC), though GitHub often starts them hours late. The refresh agent runs on Mondays.
 
 - **Refresh catalog** (`.github/workflows/refresh-catalog.yml`): updates stars, last-push dates (used by the Latest updated sort) and archived status from GitHub, and commits the changes. A repo that is deleted or made private is marked `unavailable` and hidden from the site.
 - **Link check** (`.github/workflows/link-check.yml`, right after the refresh and on every push): checks every link and opens an issue listing any that break.
 - **Version check** (`.github/workflows/version-check.yml`): compares the versions the setup guide states (`data/versions.json`) with the Midnight support matrix, the official examples and npm, and opens an issue when something changed.
-- **Weekly refresh agent** (08:30): a scheduled Claude Code agent applies version, wording and catalog updates on a branch and opens a pull request for review.
+- **Weekly refresh agent** (Mondays 08:30 China Standard Time): a scheduled Claude Code agent applies version, wording and catalog updates on a branch and opens a pull request for review.
 
 You can run any of the workflows by hand from the **Actions** tab. [MAINTAINING.md](MAINTAINING.md) has the full weekly checklist.
 

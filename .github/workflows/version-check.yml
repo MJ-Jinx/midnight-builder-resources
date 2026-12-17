@@ -2,7 +2,7 @@ name: Version check
 
 on:
   schedule:
-    - cron: "0 0 * * 1" # Mondays 00:00 UTC = 08:00 China Standard Time
+    - cron: "0 0 * * 0" # Sundays 00:00 UTC = 08:00 China Standard Time, the day before the Monday refresh agent
   workflow_dispatch:
 
 permissions:

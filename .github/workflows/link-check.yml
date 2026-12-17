@@ -3,7 +3,7 @@ name: Link check
 on:
   push:
     branches: [main]
-  workflow_run: # every Monday, right after the catalog refresh has committed its changes
+  workflow_run: # every Sunday, right after the catalog refresh has committed its changes
     workflows: ["Refresh catalog"]
     types: [completed]
   workflow_dispatch:

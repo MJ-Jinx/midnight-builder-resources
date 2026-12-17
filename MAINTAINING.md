@@ -2,16 +2,16 @@
 
 How the site is kept up to date, and the checklist for the weekly refresh. Human maintainers and the weekly Claude Code agent both follow it.
 
-## Weekly schedule (Mondays)
+## Weekly schedule
 
-| China Standard Time | UTC | Job | What it does |
-|---|---|---|---|
-| 08:00 | 00:00 | **Refresh catalog** (`refresh-catalog.yml`) | Updates stars, last-push dates and archived status in `data/catalog.json`, marks deleted or private repos `unavailable`, then commits to `main`. No review needed. |
-| right after | | **Link check** (`link-check.yml`) | Checks every link in `index.html`, `README.md` and the catalog. Opens a `broken-links` issue if any fail. |
-| 08:00 | 00:00 | **Version check** (`version-check.yml`) | Runs `scripts/check_versions.py`. Opens or updates a `versions` issue when the guide's versions fall behind upstream. |
-| 08:30 | 00:30 | **Weekly refresh agent** (Claude Code cloud task) | Works through the checklist below on a new branch and opens one pull request. The owner reviews and merges it. |
+| Day | China Standard Time | UTC | Job | What it does |
+|---|---|---|---|---|
+| Sunday | 08:00 | 00:00 | **Refresh catalog** (`refresh-catalog.yml`) | Updates stars, last-push dates and archived status in `data/catalog.json`, marks deleted or private repos `unavailable`, then commits to `main`. No review needed. |
+| Sunday | right after | | **Link check** (`link-check.yml`) | Checks every link in `index.html`, `README.md` and the catalog. Opens a `broken-links` issue if any fail. |
+| Sunday | 08:00 | 00:00 | **Version check** (`version-check.yml`) | Runs `scripts/check_versions.py`. Opens or updates a `versions` issue when the guide's versions fall behind upstream. |
+| Monday | 08:30 | 00:30 | **Weekly refresh agent** (Claude Code cloud task) | Works through the checklist below on a new branch and opens one pull request. The owner reviews and merges it. |
 
-GitHub can start scheduled jobs a few minutes late. Every job can also be run by hand from the **Actions** tab.
+GitHub often starts scheduled jobs hours late (6 to 12 hours on this repo so far). That is why the GitHub jobs run on Sunday: their catalog commit and any issues are in place before the agent starts on Monday. Every job can also be run by hand from the **Actions** tab.
 
 ## Weekly refresh checklist
 
