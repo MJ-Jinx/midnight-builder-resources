@@ -3946,6 +3946,33 @@
    "archived": false
   },
   {
+   "name": "learn-compact",
+   "owner": "Olanetsoft",
+   "url": "https://github.com/Olanetsoft/learn-compact",
+   "repo": "Olanetsoft/learn-compact",
+   "tab": "midnight",
+   "also": null,
+   "alsoCategory": null,
+   "chain": "midnight",
+   "category": "Docs & learning",
+   "level": "Beginner",
+   "desc": "Book and exercise set for learning Compact, in the style of the Rust book and Rustlings: types, circuits, witnesses, disclosure, the standard library and three small projects.",
+   "official": false,
+   "start": 0,
+   "note": "Written for compiler 0.31.1. Its example contracts and solutions still compile with 0.37.0 (17 Dec 2026), but its setup and deploy steps predate ledger 9, so use this guide's setup. Its Run buttons compile code on a separate server.",
+   "tags": [],
+   "links": [
+    {
+     "label": "Read the book",
+     "url": "https://learn-compact.netlify.app/"
+    }
+   ],
+   "stars": 3,
+   "updated": "2026-10",
+   "archived": false,
+   "pushed": "2026-10-31"
+  },
+  {
    "name": "create-mn-app",
    "owner": "midnightntwrk",
    "url": "https://github.com/midnightntwrk/create-mn-app",
